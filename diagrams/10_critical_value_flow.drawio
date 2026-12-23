@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-23T11:20:29.000Z" agent="TraeDrawio" version="24.0.0" type="device">
+  <diagram id="page-1" name="危急值闭环流程">
+    <mxGraphModel dx="0" dy="0" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1088" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr_title" value="危急值识别、通知、处置与反馈闭环流程（泳道图）" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=24;fontColor=#173A5C;align=left;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="14" width="2300" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_sub" value="医技复核识别 → 电话/系统双通道通知 → 医生/护士确认接收 → 床旁评估与处置 → 复查/效果评估 → 超时升级/质控追踪 → 全时间戳归档" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#475569;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="2300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFEFF;strokeColor=#CBD5E1;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="50" y="104" width="460" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0_hd" value="医技 / 检查检验" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F6E78;strokeColor=#1F6E78;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="50" y="104" width="460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0_accent" value="" style="rounded=0;fillColor=#1F6E78;strokeColor=none;opacity=35;" vertex="1" parent="1">
+          <mxGeometry x="50" y="152" width="4" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFBFD;strokeColor=#CBD5E1;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="510" y="104" width="460" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1_hd" value="系统 / 平台" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#475569;strokeColor=#475569;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="510" y="104" width="460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1_accent" value="" style="rounded=0;fillColor=#475569;strokeColor=none;opacity=35;" vertex="1" parent="1">
+          <mxGeometry x="510" y="152" width="4" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FBFDFF;strokeColor=#CBD5E1;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="970" y="104" width="460" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2_hd" value="住院医生" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#245A8A;strokeColor=#245A8A;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="970" y="104" width="460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2_accent" value="" style="rounded=0;fillColor=#245A8A;strokeColor=none;opacity=35;" vertex="1" parent="1">
+          <mxGeometry x="970" y="152" width="4" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FBFFFC;strokeColor=#CBD5E1;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="104" width="460" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3_hd" value="病区护士" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#246B47;strokeColor=#246B47;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="104" width="460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3_accent" value="" style="rounded=0;fillColor=#246B47;strokeColor=none;opacity=35;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="152" width="4" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FCFEFA;strokeColor=#CBD5E1;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="1890" y="104" width="460" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4_hd" value="医务科 / 质控" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3F6212;strokeColor=#3F6212;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1890" y="104" width="460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4_accent" value="" style="rounded=0;fillColor=#3F6212;strokeColor=none;opacity=35;" vertex="1" parent="1">
+          <mxGeometry x="1890" y="152" width="4" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" value="检查/检验中发现并复核危急值&lt;br&gt;（与临床、历史结果比对）" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E2F3F5;strokeColor=#1F6E78;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="100" y="164" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" value="达到危急值&lt;br&gt;标准？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#B7791F;strokeWidth=1.8;fontFamily=Microsoft YaHei;fontSize=13.6;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="116" y="264" width="328" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="norm2" value="按常规报告流程审核发布" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#64748B;strokeWidth=1.8;fontFamily=Microsoft YaHei;fontSize=13.4;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="565" y="279" width="350" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" value="立即电话通知病区，并在系统&lt;br&gt;标记/发布危急值" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E2F3F5;strokeColor=#1F6E78;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.4;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="100" y="388" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="触发弹窗/短信/电话提醒，&lt;br&gt;启动未接收升级计时" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#64748B;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.3;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="560" y="388" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" value="接收/查看危急值，&lt;br&gt;确认患者与结果" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E7F0FA;strokeColor=#245A8A;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="500" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="接听电话/查看提醒，复述确认&lt;br&gt;患者、项目、结果与时间" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E3F2E8;strokeColor=#246B47;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.4;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="500" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" value="时限监控：超时未接收/&lt;br&gt;未处置自动升级" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#64748B;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.3;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="560" y="612" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="d5" value="床旁评估，下达处置医嘱&lt;br&gt;（复查/用药/抢救）" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E7F0FA;strokeColor=#245A8A;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.4;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="612" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="执行处置医嘱，&lt;br&gt;记录病情与执行结果" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E3F2E8;strokeColor=#246B47;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.4;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="612" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="q5" value="超时升级：通知科主任/&lt;br&gt;医务科并督导处置" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ECF4DE;strokeColor=#3F6212;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.3;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1940" y="612" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" value="复查/评估处置效果，记录病程" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E7F0FA;strokeColor=#245A8A;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="724" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="复测/复查，记录复值结果与转归" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E3F2E8;strokeColor=#246B47;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.5;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="724" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" value="记录通知-接收-处置-反馈时间戳，&lt;br&gt;生成闭环记录" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#64748B;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="560" y="724" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="q6" value="质控审核：分析超时/未处置原因，&lt;br&gt;提出整改" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ECF4DE;strokeColor=#3F6212;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.3;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1940" y="724" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" value="危急值闭环完成，归档" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#E4F3E8;strokeColor=#2F7D57;strokeWidth=1.8;fontFamily=Microsoft YaHei;fontSize=13.6;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="565" y="839" width="350" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="q7" value="质控统计与持续改进：及时率、&lt;br&gt;超时率、闭环完整率" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#ECF4DE;strokeColor=#3F6212;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13.3;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1940" y="836" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="l1" target="l2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="否（非危急值）" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="l2" target="norm2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#C0392B;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#C0392B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="l2" target="l3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="发布危急值" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="l3" target="s3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="电话通知/系统提醒" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="l3" target="n4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="476" />
+              <mxPoint x="1660" y="476" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="提醒医生确认" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="s3" target="d4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="420" />
+              <mxPoint x="990" y="532" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="启动计时" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=6 4;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#64748B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="s3" target="s5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="62" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="d4" target="d5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="n4" target="n5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="下达处置医嘱" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="d5" target="n5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="超时未接收/未处置（如≥15 min）" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B7791F;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;dashPattern=6 4;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#B7791F;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="s5" target="q5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="700" />
+              <mxPoint x="2120" y="700" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="d5" target="d6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="n5" target="n6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="病程/处置记录" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="d6" target="s6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" value="复测结果/反馈" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="n6" target="s6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1660" y="812" />
+              <mxPoint x="990" y="812" />
+              <mxPoint x="990" y="740" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="s6" target="s7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="q5" target="q6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="q6" target="q7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_note" value="&lt;b&gt;图例：&lt;/b&gt;圆角矩形＝业务活动/系统任务　·　菱形＝危急值判断　·　绿色扁圆＝闭环归档　·　琥珀色虚线箭头＝超时升级。" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=11.5;fontColor=#475569;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="958" width="2300" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="footnote" value="&lt;b&gt;危急值闭环规则：&lt;/b&gt;① 医技人员发现危急值须双人复核/与临床或历史结果比对，确认后立即电话通知病区并在系统发布；系统同时弹窗、短信/企业微信提醒并启动计时。&lt;br&gt;② 病区接收人须复述确认患者、项目、结果、报告人与时间；医生及时床旁评估并下达处置医嘱，护士执行并记录；必要时复查/复测，记录复值结果与转归。&lt;br&gt;③ 超时未接收或未处置（如 15 分钟）系统自动升级至科主任/医务科并督导；所有通知、接收、处置、反馈时间戳完整留存，作为质控与追责依据。&lt;br&gt;④ 危急值报告与处置不得因费用、医保或系统故障阻断；系统故障时启用电话+纸质登记应急流程，恢复后补录。" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=11.5;fontColor=#475569;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="998" width="2300" height="72" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

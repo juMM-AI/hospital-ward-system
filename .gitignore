@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.python-version
+
+# Runtime data
+hospital.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Local / temp files
+.drawio-tmp/
+.uploads/
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

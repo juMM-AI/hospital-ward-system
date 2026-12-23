@@ -1,0 +1,261 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import badge %}
+{% block title %}患者与住院{% endblock %}
+{% block heading %}患者与住院登记{% endblock %}
+{% block subheading %}患者主索引、入院办理、床位分配与在院患者管理{% endblock %}
+
+{% block content %}
+{% set can_manage = current_user.role in ['admin', 'doctor', 'cashier'] %}
+
+<div class="grid g-side">
+  {% if can_manage %}
+  <div class="stack">
+    <div class="card mb-0">
+      <div class="card-head">
+        <div>
+          <div class="card-title">新建患者档案</div>
+          <div class="card-sub">患者主索引去重建档 · 过敏史将在医嘱开立时强制校验</div>
+        </div>
+      </div>
+      <form method="post" action="{{ url_for('patient_create') }}">
+        <div class="form-grid">
+          <div class="field mb-0">
+            <label>姓名 *</label>
+            <input class="input" name="name" placeholder="患者姓名" required>
+          </div>
+          <div class="field mb-0">
+            <label>性别</label>
+            <select class="input" name="gender">
+              <option>男</option><option>女</option>
+            </select>
+          </div>
+          <div class="field mb-0">
+            <label>出生日期</label>
+            <input class="input" name="birth_date" type="date">
+          </div>
+          <div class="field mb-0">
+            <label>身份证号</label>
+            <input class="input" name="id_no" placeholder="用于主索引去重核验">
+          </div>
+          <div class="field mb-0">
+            <label>联系电话</label>
+            <input class="input" name="phone" placeholder="手机号">
+          </div>
+          <div class="field mb-0">
+            <label>血型</label>
+            <select class="input" name="blood_type">
+              <option value="">未知</option><option>A</option><option>B</option><option>O</option><option>AB</option>
+            </select>
+          </div>
+          <div class="field mb-0">
+            <label>过敏史</label>
+            <input class="input" name="allergy_history" placeholder="如：青霉素 / 磺胺类 / 无">
+          </div>
+          <div class="field mb-0">
+            <label>医保类型</label>
+            <select class="input" name="insurance_type">
+              <option>居民医保</option><option>职工医保</option><option>自费</option><option>其他</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-teal" type="submit">保存患者档案</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card mb-0">
+      <div class="card-head">
+        <div>
+          <div class="card-title">办理入院登记</div>
+          <div class="card-sub">选择空闲床位并原子占用；同一患者不允许重复在院</div>
+        </div>
+      </div>
+      <form method="post" action="{{ url_for('admission_create') }}">
+        <div class="form-grid">
+          <div class="field mb-0 full">
+            <label>患者 *（仅显示当前无有效住院的患者）</label>
+            <select class="input" name="patient_id" required>
+              <option value="">请选择患者</option>
+              {% for p in patients if not p.admission_id %}
+              <option value="{{ p.patient_id }}">{{ p.name }} · {{ p.medical_record_no }} · 过敏史：{{ p.allergy_history or '无' }} · {{ p.insurance_type }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="field mb-0 full">
+            <label>分配床位 *（仅显示空闲床位）</label>
+            <select class="input" name="bed_id" required>
+              <option value="">请选择空闲床位</option>
+              {% for b in available_beds %}
+              <option value="{{ b.bed_id }}">{{ b.dept_name }} · {{ b.ward_name }} · {{ b.room_no }}-{{ b.bed_no }} · {{ b.bed_type }} </option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="field mb-0">
+            <label>主管医生</label>
+            <select class="input" name="doctor_id">
+              {% for d in doctors %}
+              <option value="{{ d.staff_id }}">{{ d.name }} · {{ d.title or d.role_type }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="field mb-0">
+            <label>入院类型</label>
+            <select class="input" name="admission_type">
+              <option>门诊</option><option>急诊</option><option>转院</option><option>其他</option>
+            </select>
+          </div>
+          <div class="field mb-0">
+            <label>预交金金额（元）</label>
+            <input class="input" name="prepay_amount" type="number" min="0" step="0.01" value="3000">
+          </div>
+          <div class="field mb-0">
+            <label>支付方式</label>
+            <select class="input" name="pay_method">
+              <option>银行卡</option><option>微信</option><option>支付宝</option><option>现金</option>
+            </select>
+          </div>
+          <div class="field mb-0 full">
+            <label>入院诊断</label>
+            <input class="input" name="admission_diagnosis" placeholder="如：冠心病 不稳定型心绞痛">
+          </div>
+          <div class="field mb-0 full">
+            <label class="checkline"><input type="checkbox" name="insurance_flag" checked> 医保患者（出院结算按 70% 医保支付演示计算）</label>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">办理入院并占用床位</button>
+          <span class="small muted">当前空闲床位：{{ available_beds|length }} 张</span>
+        </div>
+      </form>
+    </div>
+  </div>
+  {% else %}
+  <div class="card mb-0">
+    <div class="card-head"><div class="card-title">当前角色查看权限</div></div>
+    <div class="hint">
+      <b>{{ current_user.role_label }}</b> 当前仅可查看患者与住院信息。患者建档与入院登记由医生、住院收费员或管理员操作；医嘱由医生开立、药师审方、护士校对执行。
+    </div>
+    <div class="mt-12">
+      <div class="row">
+        <span class="muted small">医保患者费用分割规则：</span>
+        <span class="badge info">医保支付 70%</span>
+        <span class="badge info">个人自付 30%</span>
+        <span class="badge info">预交金抵扣 / 补退</span>
+      </div>
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="card mb-0">
+    <div class="card-head">
+      <div>
+        <div class="card-title">在院患者（{{ active|length }}）</div>
+        <div class="card-sub">预交金余额低于 1000 元触发欠费预警，但不得阻断抢救</div>
+      </div>
+    </div>
+    {% if active %}
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>患者 / 住院号</th>
+            <th>病区床位</th>
+            <th>入院诊断</th>
+            <th>主管医生</th>
+            <th>状态</th>
+            <th>费用 / 预交金</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for a in active %}
+          <tr>
+            <td class="nowrap">
+              <span class="strong">{{ a.patient_name }}</span>
+              <span class="subline">{{ a.admission_no }} · {{ a.gender }}</span>
+            </td>
+            <td class="nowrap">{{ a.ward_name }}<span class="subline">{{ a.room_no }}-{{ a.bed_no }}</span></td>
+            <td>{{ a.admission_diagnosis }}<span class="subline">{{ a.dept_name }} · {{ a.admission_type }}入院 · {{ a.admission_time }}</span></td>
+            <td class="nowrap">{{ a.doctor_name or '-' }}</td>
+            <td>{{ badge(a.patient_status) }}<span class="subline">{{ '已结算' if a.settled else '待结算' }}</span></td>
+            <td class="nowrap">¥{{ '%.2f'|format(a.bill_total) }}<span class="subline">预交金余额 ¥{{ '%.2f'|format(a.prepay_balance) }}</span></td>
+            <td>
+              {% if current_user.role in ['admin', 'doctor', 'nurse', 'pharmacist', 'qa'] %}
+              <a class="btn btn-ghost btn-sm" href="{{ url_for('orders', admission_id=a.admission_id) }}">查看医嘱</a>
+              {% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="empty">暂无在院患者，请先办理入院登记</div>
+    {% endif %}
+  </div>
+</div>
+
+<div class="grid g-2">
+  <div class="card mb-0">
+    <div class="card-head">
+      <div>
+        <div class="card-title">患者主索引</div>
+        <div class="card-sub">共 {{ patients|length }} 名患者 · 身份证号 / 手机号敏感字段按角色脱敏展示</div>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr><th>病案号</th><th>姓名 / 性别</th><th>联系电话</th><th>过敏史</th><th>医保</th><th>状态 / 当前住院</th></tr>
+        </thead>
+        <tbody>
+          {% for p in patients %}
+          <tr>
+            <td class="nowrap strong">{{ p.medical_record_no }}</td>
+            <td class="nowrap">{{ p.name }}<span class="subline">{{ p.gender }} · {{ p.birth_date or '生日未录' }}</span></td>
+            <td class="nowrap">{{ p.phone or '-' }}</td>
+            <td>{% if p.allergy_history and p.allergy_history not in ['无', '否认'] %}<span class="badge danger">{{ p.allergy_history }}</span>{% else %}<span class="muted">无</span>{% endif %}</td>
+            <td class="nowrap">{{ p.insurance_type }}</td>
+            <td>
+              {% if p.admission_id %}
+              {{ badge(p.patient_status) }}<span class="subline">{{ p.admission_no }} · {{ p.ward_name }} {{ p.room_no }}-{{ p.bed_no }}</span>
+              {% else %}
+              <span class="badge info">未在院</span>
+              {% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card mb-0">
+    <div class="card-head">
+      <div>
+        <div class="card-title">最近住院记录</div>
+        <div class="card-sub">含已出院记录 · 床位释放与病案归档</div>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr><th>住院号</th><th>患者</th><th>病区床位</th><th>入院时间</th><th>状态</th></tr>
+        </thead>
+        <tbody>
+          {% for a in recent_admissions %}
+          <tr>
+            <td class="nowrap strong">{{ a.admission_no }}</td>
+            <td class="nowrap">{{ a.patient_name }}</td>
+            <td class="nowrap">{{ a.ward_name }}<span class="subline">{{ a.room_no }}-{{ a.bed_no }}</span></td>
+            <td class="nowrap small">{{ a.admission_time }}</td>
+            <td>{{ badge(a.patient_status) }}{% if a.discharge_time %}<span class="subline">{{ a.discharge_time }} 出院</span>{% endif %}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,136 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import badge %}
+{% block title %}床位管理{% endblock %}
+{% block heading %}床位管理{% endblock %}
+{% block subheading %}床位状态机：空闲 → 预留 → 占用 → 待清洁 → 空闲；支持维修与停用{% endblock %}
+
+{% block content %}
+<div class="grid g-5" style="margin-bottom:18px">
+  <div class="stat">
+    <div class="stat-label">床位总数</div>
+    <div class="stat-value">{{ total }}<small>张</small></div>
+    <div class="stat-foot">覆盖 {{ wards|length }} 个病区</div>
+  </div>
+  <div class="stat green">
+    <div class="stat-label">空闲</div>
+    <div class="stat-value">{{ free }}<small>张</small></div>
+    <div class="stat-foot">可用于新入院分配</div>
+  </div>
+  <div class="stat">
+    <div class="stat-label">占用</div>
+    <div class="stat-value">{{ occupied }}<small>张</small></div>
+    <div class="stat-foot">已绑定在院患者</div>
+  </div>
+  <div class="stat amber">
+    <div class="stat-label">待清洁</div>
+    <div class="stat-value">{{ stats.get('待清洁', 0) }}<small>张</small></div>
+    <div class="stat-foot">出院/转科释放后终末消毒</div>
+  </div>
+  <div class="stat">
+    <div class="stat-label">维修 / 停用</div>
+    <div class="stat-value">{{ stats.get('维修', 0) + stats.get('停用', 0) }}<small>张</small></div>
+    <div class="stat-foot">不计入可用床位池</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="between">
+    <div>
+      <div class="card-title">床位看板</div>
+      <div class="card-sub">占用床位显示患者与住院号；待清洁床位完成终末消毒后由护士/管理员释放为空闲</div>
+    </div>
+    <div class="beds-legend">
+      <span><i style="background:#22c55e"></i>空闲</span>
+      <span><i style="background:#2563eb"></i>占用</span>
+      <span><i style="background:#f59e0b"></i>待清洁</span>
+      <span><i style="background:#8b5cf6"></i>维修</span>
+      <span><i style="background:#94a3b8"></i>停用</span>
+    </div>
+  </div>
+</div>
+
+{% for w in wards %}
+{% set occ = w.beds|selectattr('status', 'equalto', '占用')|list|length %}
+<div class="card">
+  <div class="ward-head">
+    <div>
+      <h3>{{ w.ward_name }}</h3>
+      <span>{{ w.dept_name }} · 共 {{ w.total }} 张床位 · 占用 {{ occ }} 张</span>
+    </div>
+  </div>
+  <div class="bed-grid">
+    {% for b in w.beds %}
+    {% set sclass = 'free' if b.status == '空闲' else 'occupied' if b.status == '占用' else 'clean' if b.status == '待清洁' else 'repair' if b.status == '维修' else 'stopped' %}
+    <div class="bed-card {{ sclass }}">
+      <div class="bed-head">
+        <div>
+          <div class="bed-no">{{ b.room_no }}-{{ b.bed_no }}</div>
+          <div class="bed-type">{{ b.bed_type }}床位</div>
+        </div>
+        {{ badge(b.status) }}
+      </div>
+      <div class="bed-body">
+        {% if b.status == '占用' and b.patient_name %}
+        <b>{{ b.patient_name }}</b>（{{ b.gender }}）<br>
+        <span class="muted">{{ b.admission_no }}</span>
+        {% elif b.status == '待清洁' %}
+        <span class="muted">床位已释放，等待终末消毒与验收</span>
+        {% elif b.status == '维修' %}
+        <span class="muted">设施故障维修中，暂不可分配</span>
+        {% elif b.status == '停用' %}
+        <span class="muted">已审批停用，不进入排床池</span>
+        {% else %}
+        <span class="muted">可接收新入院患者</span>
+        {% endif %}
+      </div>
+      <div class="bed-actions">
+        {% if b.status == '占用' and b.admission_id and current_user.role in ['admin', 'doctor', 'nurse', 'pharmacist', 'qa'] %}
+        <a class="btn btn-ghost btn-sm" href="{{ url_for('orders', admission_id=b.admission_id) }}">查看医嘱</a>
+        {% endif %}
+        {% if b.status == '待清洁' and current_user.role in ['admin', 'nurse'] %}
+        <form method="post" action="{{ url_for('bed_action') }}" class="inline-form">
+          <input type="hidden" name="bed_id" value="{{ b.bed_id }}">
+          <input type="hidden" name="action" value="clean_done">
+          <button class="btn btn-teal btn-sm" type="submit">消毒完成</button>
+        </form>
+        {% endif %}
+        {% if b.status == '空闲' and current_user.role in ['admin', 'nurse'] %}
+        <form method="post" action="{{ url_for('bed_action') }}" class="inline-form">
+          <input type="hidden" name="bed_id" value="{{ b.bed_id }}">
+          <input type="hidden" name="action" value="repair_start">
+          <button class="btn btn-warn btn-sm" type="submit">报修</button>
+        </form>
+        {% endif %}
+        {% if b.status == '维修' and current_user.role in ['admin', 'nurse'] %}
+        <form method="post" action="{{ url_for('bed_action') }}" class="inline-form">
+          <input type="hidden" name="bed_id" value="{{ b.bed_id }}">
+          <input type="hidden" name="action" value="repair_done">
+          <button class="btn btn-teal btn-sm" type="submit">维修完成</button>
+        </form>
+        {% endif %}
+        {% if b.status == '空闲' and current_user.role == 'admin' %}
+        <form method="post" action="{{ url_for('bed_action') }}" class="inline-form">
+          <input type="hidden" name="bed_id" value="{{ b.bed_id }}">
+          <input type="hidden" name="action" value="stop">
+          <button class="btn btn-ghost btn-sm" type="submit">停用</button>
+        </form>
+        {% endif %}
+        {% if b.status == '停用' and current_user.role == 'admin' %}
+        <form method="post" action="{{ url_for('bed_action') }}" class="inline-form">
+          <input type="hidden" name="bed_id" value="{{ b.bed_id }}">
+          <input type="hidden" name="action" value="enable">
+          <button class="btn btn-teal btn-sm" type="submit">重新启用</button>
+        </form>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endfor %}
+
+<div class="hint">
+  <b>业务规则：</b>① 入院分床使用原子更新 + 空闲校验，防止并发抢占同一床位；② 床位状态与患者住院状态联动，出院后自动转为「待清洁」并释放当前住院绑定；
+  ③ 待清洁床位须完成终末消毒验收后方可恢复空闲；④ 维修、停用床位不参与可用床位统计与分配。
+</div>
+{% endblock %}

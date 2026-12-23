@@ -1,0 +1,237 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import badge %}
+{% block title %}费用与出院{% endblock %}
+{% block heading %}费用与出院管理{% endblock %}
+{% block subheading %}预交金充值 → 自动计费 → 医保分割结算 → 出院评估/床位释放 → 病案归档与随访任务{% endblock %}
+
+{% block content %}
+<div class="grid g-4" style="margin-bottom:18px">
+  <div class="stat">
+    <div class="stat-label">在院患者费用合计</div>
+    <div class="stat-value">¥{{ '%.2f'|format(total_bills) }}</div>
+    <div class="stat-foot">由医嘱执行自动计费汇总</div>
+  </div>
+  <div class="stat teal">
+    <div class="stat-label">在院预交金余额合计</div>
+    <div class="stat-value">¥{{ '%.2f'|format(total_prepay) }}</div>
+    <div class="stat-foot">预交金充值 / 结算实时联动</div>
+  </div>
+  <div class="stat amber">
+    <div class="stat-label">欠费预警患者</div>
+    <div class="stat-value">{{ alerts|length }}<small>人</small></div>
+    <div class="stat-foot">余额低于 1000 元 · 不阻断抢救</div>
+  </div>
+  <div class="stat green">
+    <div class="stat-label">已结算待出院</div>
+    <div class="stat-value">{{ billing|selectattr('settled')|list|length }}<small>人</small></div>
+    <div class="stat-foot">结算后可办理出院并释放床位</div>
+  </div>
+</div>
+
+{% if alerts %}
+<div class="flash warning" style="margin-bottom:18px">
+  <b>欠费预警：</b>
+  {% for a in alerts %}{{ a.patient_name }}（{{ a.admission_no }}，余额 ¥{{ '%.2f'|format(a.prepay_balance) }}）{% if not loop.last %}、{% endif %}{% endfor %}
+  —— 系统提示补缴，但按业务规则不得阻断抢救医嘱执行。
+</div>
+{% endif %}
+
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="card-title">在院费用、预交金与结算</div>
+      <div class="card-sub">当前角色：<b>{{ current_user.role_label }}</b> · 收费员/管理员可充值、结算；医生/护士/管理员在结算后可办理出院</div>
+    </div>
+  </div>
+  {% if billing %}
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>患者 / 住院号</th>
+          <th>病区床位</th>
+          <th>状态</th>
+          <th>总费用</th>
+          <th>预交金余额</th>
+          <th>结算信息</th>
+          <th style="min-width:260px">操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for a in billing %}
+        <tr>
+          <td class="nowrap">
+            <span class="strong">{{ a.patient_name }}</span>
+            <span class="subline">{{ a.admission_no }} · {{ a.insurance_type }}</span>
+          </td>
+          <td class="nowrap">{{ a.ward_name }}<span class="subline">{{ a.room_no }}-{{ a.bed_no }}</span></td>
+          <td>{{ badge(a.patient_status) }}<span class="subline">{{ '医保' if a.insurance_flag else '自费' }}</span></td>
+          <td class="nowrap"><span class="strong">¥{{ '%.2f'|format(a.bill_total) }}</span><span class="subline">{{ a.fee_count }} 条费用明细</span></td>
+          <td class="nowrap">¥{{ '%.2f'|format(a.prepay_balance) }}{% if a.prepay_balance < 1000 %}<span class="subline"><span class="badge danger">欠费预警</span></span>{% endif %}</td>
+          <td style="min-width:150px">
+            {% if a.settled %}
+            {{ badge('已结算') }}
+            <span class="subline">{{ a.settlement.settlement_no }} · {{ a.settlement.settlement_time }}</span>
+            <span class="subline">医保 ¥{{ '%.2f'|format(a.settlement.insurance_paid) }} · 自付 ¥{{ '%.2f'|format(a.settlement.self_paid) }}</span>
+            <span class="subline">应退 ¥{{ '%.2f'|format(a.settlement.refund_amount) }} · 应补 ¥{{ '%.2f'|format(a.settlement.supplement_amount) }}</span>
+            {% else %}
+            {{ badge('待结算') }}
+            <span class="subline">医保预计支付 70%（如适用）</span>
+            {% endif %}
+          </td>
+          <td>
+            <div class="cell-actions">
+              {% if role in ['admin', 'cashier'] %}
+              <form method="post" action="{{ url_for('fee_prepay') }}" class="inline-form">
+                <input type="hidden" name="admission_id" value="{{ a.admission_id }}">
+                <input class="input-sm" name="amount" type="number" min="0.01" step="0.01" value="2000" style="width:78px" title="预交金充值金额">
+                <select class="input-sm" name="pay_method" style="width:70px">
+                  <option>银行卡</option><option>微信</option><option>支付宝</option><option>现金</option>
+                </select>
+                <button class="btn btn-teal btn-sm" type="submit">充值</button>
+              </form>
+              {% endif %}
+
+              {% if a.settled %}
+                {% if a.patient_status == '待出院' and role in ['admin', 'doctor', 'nurse'] %}
+                <form method="post" action="{{ url_for('fee_discharge') }}" class="inline-form" onsubmit="return confirm('确认办理出院？将释放床位并生成随访任务。');">
+                  <input type="hidden" name="admission_id" value="{{ a.admission_id }}">
+                  <button class="btn btn-primary btn-sm" type="submit">办理出院</button>
+                </form>
+                {% elif a.patient_status == '待出院' %}
+                <span class="small muted">等待医生/护士办理出院</span>
+                {% endif %}
+              {% else %}
+                {% if role in ['admin', 'cashier'] %}
+                <form method="post" action="{{ url_for('fee_settle') }}" class="inline-form" onsubmit="return confirm('确认进行出院结算？将计算医保支付、自付与预交金补退。');">
+                  <input type="hidden" name="admission_id" value="{{ a.admission_id }}">
+                  <button class="btn btn-warn btn-sm" type="submit">出院结算</button>
+                </form>
+                {% else %}
+                <span class="small muted">等待收费员结算</span>
+                {% endif %}
+              {% endif %}
+            </div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="hint mt-12">
+    <b>结算规则：</b>医保患者按总费用 70% 医保支付、30% 个人自付演示计算；预交金优先抵扣自付部分，余额大于自付时差额退回，预交金不足时提示补交；结算后患者进入「待出院」，医生/护士/管理员办理出院后床位转「待清洁」并自动生成 1 周后随访任务。
+  </div>
+  {% else %}
+  <div class="empty">暂无在院患者费用记录</div>
+  {% endif %}
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="card-title">出院与随访任务</div>
+      <div class="card-sub">病案归档、出院小结与随访闭环 · 待随访任务可由护士/质控/管理员标记完成</div>
+    </div>
+  </div>
+  {% if discharges %}
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr><th>患者 / 住院号</th><th>出院时间</th><th>出院诊断 / 转归</th><th>出院带药 / 随访计划</th><th>床位</th><th>随访任务</th><th>操作</th></tr>
+      </thead>
+      <tbody>
+        {% for d in discharges %}
+        <tr>
+          <td class="nowrap"><span class="strong">{{ d.patient_name }}</span><span class="subline">{{ d.admission_no }}</span></td>
+          <td class="nowrap small">{{ d.discharge_time }}</td>
+          <td>{{ d.discharge_diagnosis }}<span class="subline">{{ badge(d.discharge_outcome) }} · 病案：{{ '已归档' if d.discharge_summary else '待归档' }}</span></td>
+          <td style="max-width:270px">{{ d.discharge_medication }}<span class="subline">{{ d.followup_plan }}</span></td>
+          <td class="nowrap">{{ d.ward_name }}<span class="subline">{{ d.room_no }}-{{ d.bed_no }}（已释放）</span></td>
+          <td>
+            {% if d.followup_id %}
+            {{ badge(d.followup_status or '待随访') }}<span class="subline">{{ d.plan_time }} · {{ d.followup_method or '电话' }}</span>
+            {% else %}<span class="muted small">未生成</span>{% endif %}
+          </td>
+          <td>
+            {% if d.followup_id and d.followup_status == '待随访' and role in ['admin', 'nurse', 'qa'] %}
+            <form method="post" action="{{ url_for('followup_done') }}" class="inline-form">
+              <input type="hidden" name="followup_id" value="{{ d.followup_id }}">
+              <button class="btn btn-teal btn-sm" type="submit">完成随访</button>
+            </form>
+            {% elif d.followup_status == '已完成' %}
+            <span class="badge ok">随访已完成</span>
+            {% else %}
+            <span class="small muted">—</span>
+            {% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="empty">暂无出院记录</div>
+  {% endif %}
+</div>
+
+<div class="grid g-2">
+  <div class="card mb-0">
+    <div class="card-head">
+      <div>
+        <div class="card-title">费用明细</div>
+        <div class="card-sub">医嘱执行自动计费、床位/手术等费用登记</div>
+      </div>
+    </div>
+    {% if fee_rows %}
+    <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>时间</th><th>患者 / 住院号</th><th>类型</th><th>项目</th><th>金额</th><th>状态</th></tr></thead>
+        <tbody>
+          {% for f in fee_rows %}
+          <tr>
+            <td class="nowrap small">{{ f.charge_time }}</td>
+            <td class="nowrap">{{ f.patient_name }}<span class="subline">{{ f.admission_no }}</span></td>
+            <td class="nowrap">{{ f.fee_type }}</td>
+            <td>{{ f.item_name }}</td>
+            <td class="nowrap strong">¥{{ '%.2f'|format(f.amount) }}</td>
+            <td>{{ badge(f.status) }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="empty">暂无费用明细</div>
+    {% endif %}
+  </div>
+
+  <div class="card mb-0">
+    <div class="card-head">
+      <div>
+        <div class="card-title">结算记录</div>
+        <div class="card-sub">医保支付、自付、预交金抵扣与补退金额可追溯</div>
+      </div>
+    </div>
+    {% if settlements %}
+    <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>结算时间 / 单号</th><th>患者</th><th>总费用</th><th>医保 / 自付</th><th>抵扣 / 补退</th></tr></thead>
+        <tbody>
+          {% for s in settlements %}
+          <tr>
+            <td class="nowrap small">{{ s.settlement_time }}<span class="subline">{{ s.settlement_no }}</span></td>
+            <td class="nowrap">{{ s.patient_name }}<span class="subline">{{ s.admission_no }}</span></td>
+            <td class="nowrap strong">¥{{ '%.2f'|format(s.total_amount) }}</td>
+            <td class="nowrap">¥{{ '%.2f'|format(s.insurance_paid) }}<span class="subline">自付 ¥{{ '%.2f'|format(s.self_paid) }}</span></td>
+            <td class="nowrap">¥{{ '%.2f'|format(s.prepay_used) }}<span class="subline">退 ¥{{ '%.2f'|format(s.refund_amount) }} / 补 ¥{{ '%.2f'|format(s.supplement_amount) }}</span></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="empty">暂无结算记录</div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

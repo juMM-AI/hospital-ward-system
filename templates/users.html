@@ -1,0 +1,92 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import badge %}
+{% block title %}用户与权限{% endblock %}
+{% block heading %}用户与权限管理{% endblock %}
+{% block subheading %}RBAC 角色授权 + 数据范围隔离 + 演示账号；系统管理员可查看用户、人员与角色权限矩阵{% endblock %}
+
+{% block content %}
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="card-title">用户账号</div>
+      <div class="card-sub">演示账号密码均为明文提示，仅用于课程演示；生产环境应使用强密码策略与哈希存储</div>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table class="table">
+      <thead><tr><th>用户 ID</th><th>登录名</th><th>显示名称</th><th>角色</th><th>状态</th><th>关联人员 / 岗位</th></tr></thead>
+      <tbody>
+        {% for u in users %}
+        <tr>
+          <td class="nowrap">{{ u.user_id }}</td>
+          <td class="nowrap strong">{{ u.username }}</td>
+          <td class="nowrap">{{ u.display_name }}</td>
+          <td>{{ badge(u.role_label) }}</td>
+          <td>{{ badge(u.status) }}</td>
+          <td>{{ u.staff_name or '—' }}<span class="subline">{{ u.staff_title or u.role_label }}</span></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="hint mt-12">
+    <b>演示账号：</b>admin / admin123（系统管理员）· doctor / doctor123（住院医生）· nurse / nurse123（病区护士）· cashier / cashier123（住院收费员）· pharm / pharm123（药房药师）· qa / qa123（医务科质控）。
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="card-title">角色—模块权限矩阵</div>
+      <div class="card-sub">✓ 可访问；— 不可访问。各模块内的动作权限另行校验（如仅医生可开立/停止医嘱、仅药师可审方、仅护士可校对执行、仅收费员可结算）</div>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>角色</th>
+          {% for m, label in modules %}<th style="text-align:center">{{ label }}</th>{% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for role, label in role_labels.items() %}
+        <tr>
+          <td class="nowrap strong">{{ label }}<span class="subline">{{ role }}</span></td>
+          {% for m, _ in modules %}
+          <td style="text-align:center">
+            {% if matrix[role][m] %}<span class="badge ok">✓</span>{% else %}<span class="muted">—</span>{% endif %}
+          </td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="card-title">医护人员档案</div>
+      <div class="card-sub">支持医生、护士、药师、收费员、质控与管理员岗位</div>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table class="table">
+      <thead><tr><th>工号</th><th>姓名</th><th>岗位</th><th>职称 / 职务</th><th>所属科室</th></tr></thead>
+      <tbody>
+        {% for s in staff %}
+        <tr>
+          <td class="nowrap strong">{{ s.staff_no }}</td>
+          <td class="nowrap">{{ s.name }}</td>
+          <td>{{ badge(s.role_type) }}</td>
+          <td>{{ s.title or '-' }}</td>
+          <td>{{ s.dept_name or '-' }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+{% block title %}审计日志{% endblock %}
+{% block heading %}审计日志{% endblock %}
+{% block subheading %}关键业务操作全程留痕：登录、入院分床、医嘱流转、执行计费、危急值闭环、结算出院、权限与床位变更{% endblock %}
+
+{% block content %}
+<div class="card">
+  <div class="between">
+    <div>
+      <div class="card-title">操作追溯</div>
+      <div class="card-sub">共展示最近 {{ logs|length }} 条记录 · 审计日志仅追加写入，敏感参数脱敏展示</div>
+    </div>
+    <form method="get" action="{{ url_for('audit') }}" class="inline-form">
+      <label class="small muted">模块筛选</label>
+      <select class="input-sm" name="module" onchange="this.form.submit()">
+        <option value="">全部模块</option>
+        {% for m in modules %}
+        <option value="{{ m }}" {{ 'selected' if module_filter == m else '' }}>{{ m }}</option>
+        {% endfor %}
+      </select>
+      {% if module_filter %}<a class="btn btn-ghost btn-sm" href="{{ url_for('audit') }}">重置</a>{% endif %}
+    </form>
+  </div>
+</div>
+
+<div class="card">
+  {% if logs %}
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr><th>时间</th><th>操作人</th><th>角色</th><th>模块</th><th>动作</th><th>业务 ID</th><th>操作详情</th><th>IP</th></tr>
+      </thead>
+      <tbody>
+        {% for l in logs %}
+        <tr>
+          <td class="nowrap small">{{ l.created_at }}</td>
+          <td class="nowrap strong">{{ l.username or '-' }}</td>
+          <td class="nowrap small">{{ l.role_label or '-' }}</td>
+          <td class="nowrap">{{ l.module }}</td>
+          <td class="nowrap">{{ l.action }}</td>
+          <td class="nowrap small muted">{{ l.biz_id or '-' }}</td>
+          <td>{{ l.detail }}</td>
+          <td class="nowrap small muted">{{ l.ip or '-' }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="empty">当前筛选条件下暂无审计日志</div>
+  {% endif %}
+</div>
+
+<div class="hint">
+  <b>审计范围：</b>登录/退出、患者建档、入院登记与床位分配、床位状态变更（消毒/维修/停用）、医嘱开立/审方/校对/执行/停止/重提、护理评估与生命体征、危急值登记/通知/接收/反馈、预交金充值、出院结算、出院办理、随访完成等。
+  生产环境应增加日志防篡改、异地归档与敏感字段加密存储。
+</div>
+{% endblock %}

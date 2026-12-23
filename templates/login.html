@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>登录 · 医院病房管理系统</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="login-page">
+  <div class="login-wrap">
+    <section class="login-hero">
+      <div>
+        <div class="login-logo">
+          <div class="logo-mark">+</div>
+          <div>
+            <strong>医院病房管理系统</strong>
+            <span>WARDCARE MANAGEMENT</span>
+          </div>
+        </div>
+        <h1>让住院全流程<br>更安全、更高效、可追溯</h1>
+        <p>覆盖患者从入院登记、床位分配、医嘱闭环、护理评估、危急值处置，到费用结算、出院随访与审计追溯的完整业务链路。</p>
+        <div class="hero-points">
+          <div class="hero-point"><b>入院与床位</b>主索引去重、床位原子占用、转科转床与状态联动</div>
+          <div class="hero-point"><b>医嘱闭环</b>开立签名 → 药师审方 → 护士校对 → 执行计费</div>
+          <div class="hero-point"><b>危急值闭环</b>电话+系统双通道通知，全过程时间戳与处置反馈</div>
+          <div class="hero-point"><b>费用与出院</b>预交金、医保分割、结算、出院评估与随访任务</div>
+        </div>
+      </div>
+      <div class="login-foot">课程设计演示系统 · Flask + SQLite · 仅用于功能演示，请勿录入真实患者信息</div>
+    </section>
+
+    <section class="login-card">
+      <h2>账号登录</h2>
+      <div class="sub">选择演示身份快速体验不同角色的业务流程</div>
+
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        <div class="flash-wrap">
+          {% for category, message in messages %}
+          <div class="flash {{ category }}">{{ message }}</div>
+          {% endfor %}
+        </div>
+        {% endif %}
+      {% endwith %}
+
+      <form method="post" action="{{ url_for('login', next=request.args.get('next')) }}" id="loginForm">
+        <div class="field">
+          <label for="username">用户名</label>
+          <input class="input" id="username" name="username" value="{{ username or '' }}" placeholder="请输入演示账号" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">密码</label>
+          <input class="input" id="password" name="password" type="password" placeholder="请输入密码" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-block">进入系统</button>
+      </form>
+
+      <div class="demo-title">演示账号（点击卡片自动填入）</div>
+      {% set labels = {'admin':'系统管理员','doctor':'住院医生','nurse':'病区护士','cashier':'住院收费员','pharmacist':'药房药师','qa':'医务科质控'} %}
+      <div class="demo-grid">
+        {% for username, pwd, display, role, sid in demo_users %}
+        <button type="button" class="demo-account" data-u="{{ username }}" data-p="{{ pwd }}">
+          <b>{{ labels.get(role, role) }} · {{ username }}</b>
+          <span>{{ display }} / 密码：{{ pwd }}</span>
+        </button>
+        {% endfor %}
+      </div>
+      <div class="hint mt-12">
+        <b>建议体验路径：</b>医生开立医嘱 → 药师审核 → 护士校对并执行（自动计费）→ 收费员结算 → 医生办理出院。
+        试试为「王建国（青霉素过敏）」开立含「青霉素」的药品医嘱，观察系统拦截。
+      </div>
+    </section>
+  </div>
+</div>
+<script>
+  document.querySelectorAll('.demo-account').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.getElementById('username').value = btn.dataset.u;
+      document.getElementById('password').value = btn.dataset.p;
+      document.querySelectorAll('.demo-account').forEach(b => b.style.borderColor = '');
+      btn.style.borderColor = '#2563eb';
+      document.querySelector('#loginForm button[type=submit]').focus();
+    });
+  });
+</script>
+</body>
+</html>

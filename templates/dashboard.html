@@ -1,0 +1,202 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import badge %}
+{% block title %}工作台{% endblock %}
+{% block heading %}工作台{% endblock %}
+{% block subheading %}今日运行概览 · 当前登录：{{ current_user.display_name }}（{{ current_user.role_label }}）{% endblock %}
+
+{% block content %}
+<div class="grid g-5" style="margin-bottom:18px">
+  <div class="stat">
+    <div class="stat-label">在院患者</div>
+    <div class="stat-value">{{ inpatient_count }}<small>人</small></div>
+    <div class="stat-foot">含待出院患者 · 实时统计</div>
+  </div>
+  <div class="stat teal">
+    <div class="stat-label">床位占用率</div>
+    <div class="stat-value">{{ occupancy }}<small>%</small></div>
+    <div class="progress"><i style="width:{{ occupancy }}%"></i></div>
+    <div class="stat-foot" style="margin-top:6px">占用 {{ bed_stats.get('占用', 0) }} / 总床位 {{ total_beds }}</div>
+  </div>
+  <div class="stat amber">
+    <div class="stat-label">待处理医嘱</div>
+    <div class="stat-value">{{ pending_orders }}<small>条</small></div>
+    <div class="stat-foot">待审核 / 待校对 / 待执行</div>
+  </div>
+  <div class="stat red">
+    <div class="stat-label">危急值待闭环</div>
+    <div class="stat-value">{{ pending_critical }}<small>条</small></div>
+    <div class="stat-foot">发现→通知→接收→处置反馈</div>
+  </div>
+  <div class="stat green">
+    <div class="stat-label">欠费预警</div>
+    <div class="stat-value">{{ low_balance }}<small>人</small></div>
+    <div class="stat-foot">预交金余额低于 1000 元</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="card-title">医嘱状态分布</div>
+      <div class="card-sub">医保/自费患者全流程医嘱闭环；执行完成自动生成费用明细</div>
+    </div>
+    {% if 'orders' in nav_items|map(attribute='module')|list %}
+    <a class="btn btn-ghost btn-sm" href="{{ url_for('orders') }}">查看全部医嘱</a>
+    {% endif %}
+  </div>
+  <div class="status-pipeline">
+    {% for st in order_statuses %}
+    <div class="pipe-step {{ 'hot' if st in ['待审核','待校对','待执行'] else 'done' if st == '已完成' else 'bad' if st in ['已驳回','已停止'] else '' }}">
+      <b>{{ order_counts.get(st, 0) }}</b>
+      <span>{{ st }}</span>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<div class="grid g-main">
+  <div class="stack">
+    <div class="card mb-0">
+      <div class="card-head">
+        <div>
+          <div class="card-title">在院患者一览</div>
+          <div class="card-sub">患者状态、床位、主管医生、费用与结算进度</div>
+        </div>
+        {% if 'patients' in nav_items|map(attribute='module')|list %}
+        <a class="btn btn-ghost btn-sm" href="{{ url_for('patients') }}">入院登记</a>
+        {% endif %}
+      </div>
+      {% if patients %}
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>患者 / 住院号</th>
+              <th>病区床位</th>
+              <th>入院诊断</th>
+              <th>状态</th>
+              <th>费用 / 预交金</th>
+              <th>结算</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for p in patients %}
+            <tr>
+              <td class="nowrap">
+                <span class="strong">{{ p.patient_name }}</span>
+                <span class="subline">{{ p.admission_no }}</span>
+              </td>
+              <td class="nowrap">{{ p.ward_name }}<span class="subline">{{ p.room_no }}-{{ p.bed_no }}</span></td>
+              <td>{{ p.admission_diagnosis }}</td>
+              <td>{{ badge(p.patient_status) }}</td>
+              <td class="nowrap">¥{{ '%.2f'|format(p.bill_total) }}<span class="subline">余额 ¥{{ '%.2f'|format(p.prepay_balance) }}</span></td>
+              <td>{% if p.settled %}{{ badge('已结算') }}{% else %}{{ badge('待结算') }}{% endif %}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="empty">暂无在院患者</div>
+      {% endif %}
+    </div>
+
+    {% if logs %}
+    <div class="card mb-0">
+      <div class="card-head">
+        <div>
+          <div class="card-title">最近操作动态</div>
+          <div class="card-sub">关键业务操作全程写入审计日志</div>
+        </div>
+        {% if 'audit' in nav_items|map(attribute='module')|list %}
+        <a class="btn btn-ghost btn-sm" href="{{ url_for('audit') }}">审计日志</a>
+        {% endif %}
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>时间</th><th>操作人</th><th>模块</th><th>动作</th><th>详情</th></tr></thead>
+          <tbody>
+            {% for l in logs %}
+            <tr>
+              <td class="nowrap small muted">{{ l.created_at }}</td>
+              <td class="nowrap">{{ l.username }}<span class="subline">{{ l.role_label }}</span></td>
+              <td class="nowrap">{{ l.module }}</td>
+              <td class="nowrap">{{ l.action }}</td>
+              <td>{{ l.detail }}</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+
+  <div class="stack">
+    <div class="card mb-0">
+      <div class="card-head">
+        <div class="card-title">快捷入口</div>
+      </div>
+      <div class="quick-grid">
+        {% for item in nav_items if item.module != 'dashboard' %}
+        <a class="quick-link" href="{{ item.url }}"><i>{{ item.mark }}</i>{{ item.label }}</a>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="card mb-0">
+      <div class="card-head">
+        <div>
+          <div class="card-title">危急值待处置</div>
+          <div class="card-sub">超时未反馈将升级至科主任 / 医务科</div>
+        </div>
+        {% if 'critical' in nav_items|map(attribute='module')|list %}
+        <a class="btn btn-ghost btn-sm" href="{{ url_for('critical') }}">进入处理</a>
+        {% endif %}
+      </div>
+      {% if criticals %}
+      <div class="alert-list">
+        {% for c in criticals %}
+        <div class="alert-item {{ 'danger' if c.status == '待通知' else 'warn' }}">
+          <div>
+            <div class="t">{{ c.patient_name }} · {{ c.item_name }} {{ c.result_value }}</div>
+            <div class="d">{{ c.ward_name }} · {{ c.admission_no }} · 发现 {{ c.found_time }}</div>
+          </div>
+          {{ badge(c.status) }}
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="empty">当前无待处理危急值</div>
+      {% endif %}
+    </div>
+
+    <div class="card mb-0">
+      <div class="card-head">
+        <div>
+          <div class="card-title">待随访患者</div>
+          <div class="card-sub">出院后 1 周电话随访，4 周门诊复诊</div>
+        </div>
+        {% if 'fees' in nav_items|map(attribute='module')|list %}
+        <a class="btn btn-ghost btn-sm" href="{{ url_for('fees') }}">出院与随访</a>
+        {% endif %}
+      </div>
+      {% if followups %}
+      <div class="alert-list">
+        {% for f in followups %}
+        <div class="alert-item">
+          <div>
+            <div class="t">{{ f.patient_name }} · {{ f.method }}随访</div>
+            <div class="d">计划时间 {{ f.plan_time }} · {{ f.admission_no }}</div>
+          </div>
+          {{ badge('待随访') }}
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <div class="empty">暂无待随访任务</div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,917 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-23T11:08:43.000Z" agent="TraeDrawio" version="24.0.0" type="device">
+  <diagram id="page-1" name="角色权限矩阵表">
+    <mxGraphModel dx="0" dy="0" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1742" pageHeight="1372" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr_title" value="医院病房管理系统 · 角色—功能权限矩阵表" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=24;fontColor=#173A5C;align=left;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="16" width="1662" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_sub" value="9 类角色 × 28 项关键功能　·　RBAC + 科室/病区/本人数据范围 + 敏感字段脱敏 + 审批留痕" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#475569;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="52" width="1662" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_strip" value="&lt;b&gt;权限符号：&lt;/b&gt;　&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt; 经办 / 维护 / 执行　　&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt; 查询 / 导出 / 协同　　&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt; 审批 / 监管 / 复核　　&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt; 无权限" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=12.5;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="86" width="1662" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="tbl_bg" value="" style="rounded=0;fillColor=#FFFFFF;strokeColor=#173A5C;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="128" width="1662" height="1074" as="geometry" />
+        </mxCell>
+        <mxCell id="th_func" value="&lt;b&gt;功能域 / 功能项&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3B5C;strokeColor=#6B8CAE;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=13.2;fontColor=#FFFFFF;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="128" width="420" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="th_role1" value="患者&lt;br&gt;家属" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3B5C;strokeColor=#6B8CAE;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="128" width="138" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="th_role2" value="住院&lt;br&gt;医生" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3B5C;strokeColor=#6B8CAE;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="598" y="128" width="138" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="th_role3" value="护士" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3B5C;strokeColor=#6B8CAE;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="736" y="128" width="138" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="th_role4" value="护士长&lt;br&gt;护理部" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3B5C;strokeColor=#6B8CAE;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="874" y="128" width="138" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="th_role5" value="住院&lt;br&gt;收费员" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3B5C;strokeColor=#6B8CAE;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="128" width="138" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="th_role6" value="药房&lt;br&gt;药师" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3B5C;strokeColor=#6B8CAE;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="128" width="138" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="th_role7" value="医技&lt;br&gt;人员" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3B5C;strokeColor=#6B8CAE;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="128" width="138" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="th_role8" value="医务科&lt;br&gt;质控" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3B5C;strokeColor=#6B8CAE;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="128" width="138" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="th_role9" value="系统&lt;br&gt;管理员" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1F3B5C;strokeColor=#6B8CAE;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#FFFFFF;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="128" width="138" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="grp1" value="&lt;b&gt;A　入院与床位&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#9A6400;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="1662" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_name" value="入院登记与身份/医保核验" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="210" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_c1" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="210" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="210" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="210" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="210" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_c5" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="210" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="210" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="210" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="210" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f1_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="210" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_name" value="预交金收退与住院收费" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="239" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_c1" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="239" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_c2" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="239" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="239" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="239" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_c5" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="239" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="239" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="239" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="239" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f2_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="239" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f3_name" value="床位分配、调整与转科转床" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="268" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f3_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="268" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f3_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="268" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f3_c3" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="268" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f3_c4" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="268" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f3_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="268" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f3_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="268" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f3_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="268" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f3_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="268" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f3_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="268" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f4_name" value="床位状态与使用监控" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="297" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f4_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="297" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f4_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="297" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f4_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="297" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f4_c4" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="297" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f4_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="297" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f4_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="297" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f4_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="297" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f4_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="297" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f4_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="297" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="grp2" value="&lt;b&gt;B　医嘱与诊疗&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#1F4E79;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="326" width="1662" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f5_name" value="长期/临时医嘱开立与停止" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="356" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f5_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="356" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f5_c2" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="356" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f5_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="356" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f5_c4" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="356" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f5_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="356" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f5_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="356" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f5_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="356" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f5_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="356" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f5_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="356" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f6_name" value="药师审方与合理用药干预" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="385" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f6_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="385" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f6_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="385" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f6_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="385" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f6_c4" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="385" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f6_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="385" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f6_c6" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="385" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f6_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="385" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f6_c8" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="385" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f6_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="385" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f7_name" value="医嘱校对、执行与双人核对" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="414" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f7_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="414" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f7_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="414" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f7_c3" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="414" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f7_c4" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="414" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f7_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="414" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f7_c6" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="414" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f7_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="414" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f7_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="414" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f7_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="414" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f8_name" value="检查检验申请、执行与报告" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="443" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f8_c1" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="443" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f8_c2" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="443" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f8_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="443" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f8_c4" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="443" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f8_c5" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="443" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f8_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="443" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f8_c7" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="443" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f8_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="443" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f8_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="443" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f9_name" value="手术/会诊/输血申请与审批" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="472" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f9_c1" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="472" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f9_c2" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="472" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f9_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="472" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f9_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="472" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f9_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="472" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f9_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="472" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f9_c7" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="472" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f9_c8" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="472" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f9_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="472" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f10_name" value="危急值接收、处置与反馈" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="501" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f10_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="501" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f10_c2" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="501" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f10_c3" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="501" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f10_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="501" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f10_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="501" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f10_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="501" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f10_c7" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="501" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f10_c8" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="501" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f10_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="501" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="grp3" value="&lt;b&gt;C　护理与质量&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F6B61;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="530" width="1662" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f11_name" value="护理评估、风险筛查与分级" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="560" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f11_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="560" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f11_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="560" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f11_c3" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="560" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f11_c4" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="560" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f11_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="560" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f11_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="560" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f11_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="560" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f11_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="560" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f11_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="560" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f12_name" value="生命体征、护理记录与交接班" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="589" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f12_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="589" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f12_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="589" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f12_c3" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="589" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f12_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="589" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f12_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="589" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f12_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="589" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f12_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="589" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f12_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="589" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f12_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="589" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f13_name" value="护理计划、任务执行与扫码核对" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="618" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f13_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="618" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f13_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="618" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f13_c3" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="618" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f13_c4" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="618" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f13_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="618" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f13_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="618" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f13_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="618" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f13_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="618" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f13_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="618" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f14_name" value="不良事件/院感上报与整改" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="647" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f14_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="647" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f14_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="647" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f14_c3" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="647" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f14_c4" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="647" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f14_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="647" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f14_c6" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="647" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f14_c7" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="647" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f14_c8" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="647" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f14_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="647" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f15_name" value="病案首页、出院小结与归档" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="676" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f15_c1" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="676" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f15_c2" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="676" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f15_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="676" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f15_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="676" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f15_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="676" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f15_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="676" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f15_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="676" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f15_c8" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="676" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f15_c9" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="676" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="grp4" value="&lt;b&gt;D　费用与出院&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#9A6400;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="705" width="1662" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f16_name" value="医嘱计费、退费与日清单" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="735" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f16_c1" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="735" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f16_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="735" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f16_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="735" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f16_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="735" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f16_c5" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="735" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f16_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="735" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f16_c7" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="735" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f16_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="735" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f16_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="735" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f17_name" value="预交金催缴与欠费控制" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="764" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f17_c1" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="764" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f17_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="764" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f17_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="764" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f17_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="764" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f17_c5" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="764" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f17_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="764" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f17_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="764" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f17_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="764" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f17_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="764" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f18_name" value="出院/中途/医保结算" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="793" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f18_c1" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="793" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f18_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="793" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f18_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="793" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f18_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="793" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f18_c5" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="793" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f18_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="793" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f18_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="793" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f18_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="793" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f18_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="793" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f19_name" value="出院带药审核与发放" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="822" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f19_c1" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="822" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f19_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="822" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f19_c3" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="822" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f19_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="822" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f19_c5" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="822" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f19_c6" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="822" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f19_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="822" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f19_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="822" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f19_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="822" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="grp5" value="&lt;b&gt;E　药事与耗材&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#5B3F99;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="851" width="1662" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f20_name" value="药品/耗材目录与库存管理" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="881" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f20_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="881" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f20_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="881" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f20_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="881" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f20_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="881" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f20_c5" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="881" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f20_c6" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="881" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f20_c7" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="881" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f20_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="881" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f20_c9" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="881" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f21_name" value="高危/麻精药品与基数药管理" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="910" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f21_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="910" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f21_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="910" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f21_c3" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="910" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f21_c4" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="910" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f21_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="910" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f21_c6" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="910" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f21_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="910" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f21_c8" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="910" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f21_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="910" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="grp6" value="&lt;b&gt;F　随访与运营&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E4F3E8;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#246B47;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="939" width="1662" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f22_name" value="随访计划、执行与满意度" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="969" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f22_c1" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="969" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f22_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="969" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f22_c3" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="969" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f22_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="969" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f22_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="969" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f22_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="969" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f22_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="969" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f22_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="969" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f22_c9" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="969" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f23_name" value="统计报表与运营分析" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="998" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f23_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="998" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f23_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="998" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f23_c3" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="998" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f23_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="998" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f23_c5" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="998" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f23_c6" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="998" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f23_c7" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="998" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f23_c8" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="998" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f23_c9" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="998" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f24_name" value="医保政策/收费价格维护" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1027" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f24_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="1027" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f24_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="1027" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f24_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="1027" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f24_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="1027" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f24_c5" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="1027" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f24_c6" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="1027" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f24_c7" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="1027" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f24_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="1027" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f24_c9" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="1027" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="grp7" value="&lt;b&gt;G　系统管理&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#334155;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1056" width="1662" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="f25_name" value="用户、角色与权限管理" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1086" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f25_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="1086" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f25_c2" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="1086" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f25_c3" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="1086" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f25_c4" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="1086" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f25_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="1086" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f25_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="1086" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f25_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="1086" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f25_c8" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="1086" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f25_c9" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="1086" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f26_name" value="数据字典、接口与参数配置" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1115" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f26_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="1115" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f26_c2" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="1115" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f26_c3" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="1115" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f26_c4" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="1115" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f26_c5" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="1115" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f26_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="1115" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f26_c7" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="1115" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f26_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="1115" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f26_c9" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="1115" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f27_name" value="日志审计、备份与隐私保护" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1144" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f27_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="1144" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f27_c2" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="1144" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f27_c3" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="1144" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f27_c4" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="1144" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f27_c5" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="1144" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f27_c6" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="1144" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f27_c7" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="1144" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f27_c8" value="&lt;span style='font-size:16px;color:#9A6400'&gt;▲&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="1144" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f27_c9" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="1144" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f28_name" value="电子签名与 CA 证书管理" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12.8;fontColor=#0F172A;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1173" width="420" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f28_c1" value="&lt;span style='font-size:16px;color:#94A3B8'&gt;—&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="460" y="1173" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f28_c2" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="598" y="1173" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f28_c3" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="736" y="1173" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f28_c4" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="874" y="1173" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f28_c5" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1012" y="1173" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f28_c6" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="1173" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f28_c7" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1288" y="1173" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f28_c8" value="&lt;span style='font-size:17px;color:#0F766E'&gt;◐&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1426" y="1173" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="f28_c9" value="&lt;span style='font-size:18px;color:#1F4E79'&gt;●&lt;/span&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4F8FD;strokeColor=#CBD5E1;strokeWidth=0.8;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;spacingLeft=8;spacingRight=6;" vertex="1" parent="1">
+          <mxGeometry x="1564" y="1173" width="138" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="matrix_note" value="&lt;b&gt;权限与安全约束：&lt;/b&gt;&lt;br&gt;① 医生仅可操作本人主管/管辖患者；护士按病区授权；护士长可审批本病区床位、排班与护理质控；收费员不得修改临床医嘱。&lt;br&gt;② 药师仅见审方所需信息；医技仅见申请单与标本信息；医务科/质控以只读、监管和审批为主；系统管理员维护账号与配置，不直接查阅临床敏感内容，运维访问需双人授权并全程审计。&lt;br&gt;③ 患者/家属仅可查询本人（授权监护人）的住院、费用、检查报告与随访信息；身份证号、手机号、诊断等敏感字段按角色脱敏展示。&lt;br&gt;④ 所有新增、修改、审批、导出、导出打印操作写入审计日志；越权访问与批量导出触发告警。" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=11.6;fontColor=#475569;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1218" width="1662" height="112" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

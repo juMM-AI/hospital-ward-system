@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-23T11:30:11.000Z" agent="TraeDrawio" version="24.0.0" type="device">
+  <diagram id="page-1" name="0层数据流图">
+    <mxGraphModel dx="0" dy="0" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2760" pageHeight="1560" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr_title" value="医院病房管理系统 · 0 层数据流图（Level-0 DFD）" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=24;fontColor=#173A5C;align=left;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="14" width="2660" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_sub" value="9 个加工（P1–P9）｜10 个数据存储（D1–D10）｜7 类外部实体　·　展示系统内部主要加工、数据存储与核心数据流" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#475569;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="2660" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="P1" value="&lt;div style='font-size:12px;color:#1F4E79;letter-spacing:1px'&gt;P1&lt;/div&gt;&lt;div style='font-size:15.5px;font-weight:700;color:#173A5C;margin-top:2px'&gt;入院与床位管理&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#173A5C;strokeWidth=2;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="510" y="160" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="P2" value="&lt;div style='font-size:12px;color:#1F4E79;letter-spacing:1px'&gt;P2&lt;/div&gt;&lt;div style='font-size:15.5px;font-weight:700;color:#173A5C;margin-top:2px'&gt;医嘱与诊疗管理&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#173A5C;strokeWidth=2;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="160" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="P4" value="&lt;div style='font-size:12px;color:#1F4E79;letter-spacing:1px'&gt;P4&lt;/div&gt;&lt;div style='font-size:15.5px;font-weight:700;color:#173A5C;margin-top:2px'&gt;检查检验与危急值&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#173A5C;strokeWidth=2;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1770" y="160" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="P3" value="&lt;div style='font-size:12px;color:#1F4E79;letter-spacing:1px'&gt;P3&lt;/div&gt;&lt;div style='font-size:15.5px;font-weight:700;color:#173A5C;margin-top:2px'&gt;护理评估与执行&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#173A5C;strokeWidth=2;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="510" y="620" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="P5" value="&lt;div style='font-size:12px;color:#1F4E79;letter-spacing:1px'&gt;P5&lt;/div&gt;&lt;div style='font-size:15.5px;font-weight:700;color:#173A5C;margin-top:2px'&gt;药品与耗材管理&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#173A5C;strokeWidth=2;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="620" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="P8" value="&lt;div style='font-size:12px;color:#1F4E79;letter-spacing:1px'&gt;P8&lt;/div&gt;&lt;div style='font-size:15.5px;font-weight:700;color:#173A5C;margin-top:2px'&gt;质控与统计分析&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#173A5C;strokeWidth=2;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1770" y="620" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="P6" value="&lt;div style='font-size:12px;color:#1F4E79;letter-spacing:1px'&gt;P6&lt;/div&gt;&lt;div style='font-size:15.5px;font-weight:700;color:#173A5C;margin-top:2px'&gt;费用与结算管理&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#173A5C;strokeWidth=2;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="510" y="1080" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="P7" value="&lt;div style='font-size:12px;color:#1F4E79;letter-spacing:1px'&gt;P7&lt;/div&gt;&lt;div style='font-size:15.5px;font-weight:700;color:#173A5C;margin-top:2px'&gt;出院与随访管理&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#173A5C;strokeWidth=2;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="1080" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="P9" value="&lt;div style='font-size:12px;color:#1F4E79;letter-spacing:1px'&gt;P9&lt;/div&gt;&lt;div style='font-size:15.5px;font-weight:700;color:#173A5C;margin-top:2px'&gt;系统与权限管理&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#173A5C;strokeWidth=2;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1770" y="1080" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="D1" value="&lt;b&gt;D1&lt;/b&gt;　患者主索引 / 住院登记" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="465" y="335" width="230" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="D2" value="&lt;b&gt;D2&lt;/b&gt;　床位 / 病区主数据" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="705" y="335" width="230" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="D3" value="&lt;b&gt;D3&lt;/b&gt;　医嘱 / 执行记录" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="335" width="420" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="D5" value="&lt;b&gt;D5&lt;/b&gt;　检查检验 / 危急值" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1750" y="335" width="420" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="D4" value="&lt;b&gt;D4&lt;/b&gt;　护理评估 / 生命体征 / 护理文书" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="480" y="795" width="440" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="D6" value="&lt;b&gt;D6&lt;/b&gt;　药品 / 耗材 / 库存" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="795" width="420" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="D9" value="&lt;b&gt;D9&lt;/b&gt;　质控 / 不良事件 / 审计日志" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1740" y="795" width="440" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="D7" value="&lt;b&gt;D7&lt;/b&gt;　费用 / 预交金 / 结算" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="480" y="1255" width="440" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="D8" value="&lt;b&gt;D8&lt;/b&gt;　出院 / 病案 / 随访" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="1255" width="420" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="D10" value="&lt;b&gt;D10&lt;/b&gt;　用户 / 权限 / 数据字典" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.5;fontFamily=Microsoft YaHei;fontSize=12;fontColor=#0F172A;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1750" y="1255" width="420" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" value="&lt;b&gt;患者 / 家属&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#6B5BA7;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13;fontColor=INK;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="150" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="doctor" value="&lt;b&gt;住院医生&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#6B5BA7;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13;fontColor=INK;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="450" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="nurse" value="&lt;b&gt;病区护士&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#6B5BA7;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13;fontColor=INK;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="760" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="cashier" value="&lt;b&gt;住院处 / 收费&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#6B5BA7;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13;fontColor=INK;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1100" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="pharm" value="&lt;b&gt;药房 / 医技&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#6B5BA7;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13;fontColor=INK;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="2500" y="180" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="qa" value="&lt;b&gt;医务科 / 质控&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#6B5BA7;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13;fontColor=INK;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="2500" y="660" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="ins" value="&lt;b&gt;医保 / 外部系统&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#6B5BA7;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=13;fontColor=INK;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="2500" y="1080" width="220" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="s_p1_d1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A6B;strokeWidth=1.35;endArrow=block;endFill=1;endSize=9;startArrow=block;startSize=9;startFill=1;exitX=0.3;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#1F7A6B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P1" target="D1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_p1_d2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A6B;strokeWidth=1.35;endArrow=block;endFill=1;endSize=9;startArrow=block;startSize=9;startFill=1;exitX=0.7;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#1F7A6B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P1" target="D2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_p2_d3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A6B;strokeWidth=1.35;endArrow=block;endFill=1;endSize=9;startArrow=block;startSize=9;startFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#1F7A6B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P2" target="D3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_p4_d5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A6B;strokeWidth=1.35;endArrow=block;endFill=1;endSize=9;startArrow=block;startSize=9;startFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#1F7A6B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P4" target="D5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_p3_d4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A6B;strokeWidth=1.35;endArrow=block;endFill=1;endSize=9;startArrow=block;startSize=9;startFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#1F7A6B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P3" target="D4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_p5_d6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A6B;strokeWidth=1.35;endArrow=block;endFill=1;endSize=9;startArrow=block;startSize=9;startFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#1F7A6B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P5" target="D6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_p8_d9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A6B;strokeWidth=1.35;endArrow=block;endFill=1;endSize=9;startArrow=block;startSize=9;startFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#1F7A6B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P8" target="D9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_p6_d7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A6B;strokeWidth=1.35;endArrow=block;endFill=1;endSize=9;startArrow=block;startSize=9;startFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#1F7A6B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P6" target="D7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_p7_d8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A6B;strokeWidth=1.35;endArrow=block;endFill=1;endSize=9;startArrow=block;startSize=9;startFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#1F7A6B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P7" target="D8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="s_p9_d10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1F7A6B;strokeWidth=1.35;endArrow=block;endFill=1;endSize=9;startArrow=block;startSize=9;startFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#1F7A6B;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P9" target="D10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pat_p1" value="入院申请/预交金" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.35;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="patient" target="P1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_p1_pat" value="床位/住院信息" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.68;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.68;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P1" target="patient">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_p6_pat" value="日清单/结算单" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P6" target="patient">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="330" y="1150" />
+              <mxPoint x="330" y="230" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_p7_pat" value="出院小结/随访" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.68;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P7" target="patient">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="1015" />
+              <mxPoint x="365" y="1015" />
+            </Array>
+            <mxPoint x="0" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_doc_p2" value="医嘱/诊断/手术/会诊/出院" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="doctor" target="P2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="491" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_p2_doc" value="报告/危急值/提醒" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P2" target="doctor">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="230" />
+              <mxPoint x="1040" y="400" />
+              <mxPoint x="400" y="400" />
+              <mxPoint x="400" y="491" />
+            </Array>
+            <mxPoint x="0" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_nur_p3" value="评估/体征/执行/记录" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="nurse" target="P3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="462" y="801" />
+              <mxPoint x="462" y="780" />
+              <mxPoint x="700" y="780" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_p3_nur" value="护理任务/风险预警" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P3" target="nurse">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="448" y="690" />
+              <mxPoint x="448" y="801" />
+            </Array>
+            <mxPoint x="0" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cash_p6" value="登记/预交金/结算申请" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.35;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="cashier" target="P6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_p6_cash" value="费用清单/发票" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.7;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P6" target="cashier">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pharm_p4" value="报告/危急值" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.3;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="pharm" target="P4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_p4_pharm" value="检查申请/预约" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.7;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P4" target="pharm">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pharm_p5" value="审方/发药/退药/库存" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.68;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="pharm" target="P5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2380" y="221" />
+              <mxPoint x="2380" y="560" />
+              <mxPoint x="1640" y="560" />
+              <mxPoint x="1640" y="715" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_q_a" value="质控规则/审批" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.35;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.35;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="qa" target="P8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_p8_qa" value="质控报表/预警" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.68;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.68;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P8" target="qa">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ins_p7" value="医保资格/支付回执" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.4;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.65;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="ins" target="P7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2350" y="1121" />
+              <mxPoint x="2350" y="1236" />
+              <mxPoint x="1387" y="1236" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_p7_ins" value="结算请求/费用明细" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0.8;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.9;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P7" target="ins">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1444" y="1244" />
+              <mxPoint x="2340" y="1244" />
+              <mxPoint x="2340" y="1154" />
+            </Array>
+            <mxPoint x="0" y="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i_p1_p2" value="患者/床位信息" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.4;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.4;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P1" target="P2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i_p2_p3" value="医嘱/护理任务" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.68;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P2" target="P3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="230" />
+              <mxPoint x="1000" y="690" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i_p2_p4" value="检查检验申请" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.35;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P2" target="P4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i_p4_p2" value="报告/危急值" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.68;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.68;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P4" target="P2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i_p2_p5" value="药品医嘱/耗材申请" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.68;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.35;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P2" target="P5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1600" y="255" />
+              <mxPoint x="1600" y="669" />
+            </Array>
+            <mxPoint x="-62" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i_p3_p6" value="执行记录/护理计费" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P3" target="P6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="425" y="690" />
+              <mxPoint x="425" y="1185" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i_p5_p6" value="药品/耗材计费" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.6;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P5" target="P6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="690" />
+              <mxPoint x="980" y="1010" />
+              <mxPoint x="700" y="1010" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i_p4_p8" value="报告/危急值/质控数据" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.68;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P4" target="P8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2260" y="230" />
+              <mxPoint x="2260" y="690" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i_p7_p8" value="出院/随访/病案数据" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F6B61;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.4;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.65;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#0F6B61;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P7" target="P8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="1150" />
+              <mxPoint x="1640" y="1000" />
+              <mxPoint x="2210" y="1000" />
+              <mxPoint x="2210" y="690" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i_p9_p8" value="权限/日志/字典" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.5;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=11.4;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="P9" target="P8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1690" y="1150" />
+              <mxPoint x="1690" y="690" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dfd0_note" value="&lt;b&gt;图例：&lt;/b&gt;椭圆＝加工（P1–P9）；圆柱＝数据存储（D1–D10）；矩形＝外部实体；箭头＝数据流；双向箭头＝加工与数据存储之间的读写。&lt;br&gt;&lt;b&gt;主要数据流说明：&lt;/b&gt;入院/床位登记进入 P1；医生医嘱经 P2 校验分发至 P3/P4/P5；执行与报告数据回流 P2、P6、P8；费用由 P6 汇总/结算，出院随访由 P7 管理；P8 汇总质控/危急值/随访等指标；P9 提供 RBAC、字典、接口与日志支撑。&lt;br&gt;为保持 0 层图可读性，部分跨加工细粒度数据流（如具体字段级校验、状态变更日志、医保明细上传）在各专项子流程、用例图及数据库表结构图中展开；所有临床与费用操作全程留痕。" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=11.3;fontColor=#475569;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1372" width="2680" height="142" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

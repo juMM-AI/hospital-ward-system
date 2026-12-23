@@ -1,0 +1,183 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import badge %}
+{% block title %}医嘱管理{% endblock %}
+{% block heading %}医嘱管理{% endblock %}
+{% block subheading %}开立签名 → 药师审方 → 护士校对 → 执行计费 → 完成；支持驳回、停止与重新提交{% endblock %}
+
+{% block content %}
+{% if can_create %}
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="card-title">开立医嘱</div>
+      <div class="card-sub">医生电子签名提交；系统实时校验患者过敏史，拦截不合理用药</div>
+    </div>
+    <span class="badge info">当前：{{ current_user.display_name }} · {{ current_user.role_label }}</span>
+  </div>
+  <form method="post" action="{{ url_for('order_create') }}">
+    <div class="form-grid" style="grid-template-columns: 1.4fr .7fr .7fr .7fr;">
+      <div class="field mb-0">
+        <label>在院患者 *</label>
+        <select class="input" name="admission_id" required>
+          <option value="">请选择患者</option>
+          {% for a in active %}
+          <option value="{{ a.admission_id }}">{{ a.patient_name }} · {{ a.admission_no }} · {{ a.ward_name }} {{ a.room_no }}-{{ a.bed_no }} · 过敏史：{{ a.allergy_history or '无' }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="field mb-0">
+        <label>医嘱类型</label>
+        <select class="input" name="order_type">
+          <option>长期</option><option>临时</option>
+        </select>
+      </div>
+      <div class="field mb-0">
+        <label>医嘱类别</label>
+        <select class="input" name="order_category">
+          <option>药品</option><option>检验</option><option>检查</option><option>治疗</option><option>护理</option><option>手术</option><option>其他</option>
+        </select>
+      </div>
+      <div class="field mb-0">
+        <label>优先级</label>
+        <select class="input" name="priority">
+          <option>常规</option><option>紧急</option><option>即刻</option><option>危急</option>
+        </select>
+      </div>
+      <div class="field mb-0 full">
+        <label>医嘱内容 *</label>
+        <input class="input" name="order_content" placeholder="如：阿司匹林肠溶片 100mg 口服 qd；或：血常规 + CRB 复查" required>
+      </div>
+    </div>
+    <div class="form-actions">
+      <button class="btn btn-primary" type="submit">电子签名并提交审方</button>
+      <span class="small muted">演示拦截：为「王建国（青霉素过敏）」开立含「青霉素」的药品医嘱；为其他患者开立则正常进入待审核。</span>
+    </div>
+  </form>
+  <div class="hint mt-12">
+    <b>闭环说明：</b>药师审方通过 → 待校对；护士校对通过 → 待执行；护士执行 → 自动生成费用明细并累计患者费用；医生可在执行前停止医嘱，被驳回医嘱可修改后重新提交。
+  </div>
+</div>
+{% endif %}
+
+<div class="card">
+  <div class="between" style="margin-bottom:12px">
+    <div>
+      <div class="card-title">医嘱列表</div>
+      <div class="card-sub">当前角色：<b>{{ current_user.role_label }}</b> · 仅显示当前角色可执行的流转按钮</div>
+    </div>
+    {% if admission_filter %}
+    <a class="btn btn-ghost btn-sm" href="{{ url_for('orders') }}">清除住院筛选</a>
+    {% endif %}
+  </div>
+
+  <div class="filter-tabs">
+    <a class="filter-tab {{ 'active' if not status_filter else '' }}" href="{{ url_for('orders') if not admission_filter else url_for('orders', admission_id=admission_filter) }}">全部 <em>{{ counts.values()|sum }}</em></a>
+    {% for st in order_statuses %}
+    <a class="filter-tab {{ 'active' if status_filter == st else '' }}" href="{{ url_for('orders', status=st) if not admission_filter else url_for('orders', status=st, admission_id=admission_filter) }}">{{ st }} <em>{{ counts.get(st, 0) }}</em></a>
+    {% endfor %}
+  </div>
+
+  {% if orders %}
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>医嘱号 / 时间</th>
+          <th>患者 / 住院号</th>
+          <th>类型 / 类别</th>
+          <th>医嘱内容</th>
+          <th>开立医生</th>
+          <th>状态</th>
+          <th style="min-width:220px">流转操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for o in orders %}
+        <tr>
+          <td class="nowrap">
+            <span class="strong">{{ o.order_no }}</span>
+            <span class="subline">{{ o.created_at }}</span>
+            {% if o.executed_at %}<span class="subline">执行：{{ o.executed_at }}</span>{% endif %}
+          </td>
+          <td class="nowrap">
+            <span class="strong">{{ o.patient_name }}</span>
+            <span class="subline">{{ o.admission_no }} · {{ o.ward_name }} {{ o.room_no }}-{{ o.bed_no }}</span>
+          </td>
+          <td class="nowrap">{{ o.order_type }}<span class="subline">{{ o.order_category }} · {{ o.priority }}</span></td>
+          <td>{{ o.order_content }}</td>
+          <td class="nowrap">{{ o.doctor_name or '-' }}</td>
+          <td>
+            {{ badge(o.status) }}
+            {% if o.verifier_name %}<span class="subline">校对：{{ o.verifier_name }}</span>{% endif %}
+            {% if o.reject_reason %}<span class="subline">驳回：{{ o.reject_reason }}</span>{% endif %}
+            {% if o.stop_reason %}<span class="subline">停止：{{ o.stop_reason }}</span>{% endif %}
+          </td>
+          <td>
+            <div class="cell-actions">
+              {% if o.status == '待审核' and role in ['admin', 'pharmacist'] %}
+              <form method="post" action="{{ url_for('order_action') }}" class="inline-form">
+                <input type="hidden" name="order_id" value="{{ o.order_id }}">
+                <input class="input-sm" name="reason" placeholder="驳回原因（可选）" style="width:105px">
+                <button class="btn btn-teal btn-sm" name="action" value="approve" type="submit">审方通过</button>
+                <button class="btn btn-danger btn-sm" name="action" value="reject" type="submit">驳回</button>
+              </form>
+              {% endif %}
+
+              {% if o.status == '待校对' and role in ['admin', 'nurse'] %}
+              <form method="post" action="{{ url_for('order_action') }}" class="inline-form">
+                <input type="hidden" name="order_id" value="{{ o.order_id }}">
+                <button class="btn btn-teal btn-sm" name="action" value="verify" type="submit">校对通过</button>
+              </form>
+              {% endif %}
+
+              {% if o.status == '待执行' and role in ['admin', 'nurse'] %}
+              <form method="post" action="{{ url_for('order_action') }}" class="inline-form">
+                <input type="hidden" name="order_id" value="{{ o.order_id }}">
+                <button class="btn btn-primary btn-sm" name="action" value="execute" type="submit">执行并计费</button>
+              </form>
+              {% endif %}
+
+              {% if o.status == '已驳回' and role in ['admin', 'doctor'] %}
+              <form method="post" action="{{ url_for('order_action') }}" class="inline-form">
+                <input type="hidden" name="order_id" value="{{ o.order_id }}">
+                <button class="btn btn-warn btn-sm" name="action" value="resubmit" type="submit">修改后重新提交</button>
+              </form>
+              {% endif %}
+
+              {% if o.status in ['待审核', '待校对', '待执行'] and role in ['admin', 'doctor'] %}
+              <form method="post" action="{{ url_for('order_action') }}" class="inline-form" onsubmit="return confirm('确认停止该医嘱？');">
+                <input type="hidden" name="order_id" value="{{ o.order_id }}">
+                <input class="input-sm" name="reason" placeholder="停止原因" style="width:90px">
+                <button class="btn btn-warn btn-sm" name="action" value="stop" type="submit">停止</button>
+              </form>
+              {% endif %}
+
+              {% set has_action = false %}
+              {% if o.status == '待审核' %}{% set has_action = role in ['admin', 'pharmacist', 'doctor'] %}
+              {% elif o.status == '待校对' %}{% set has_action = role in ['admin', 'nurse', 'doctor'] %}
+              {% elif o.status == '待执行' %}{% set has_action = role in ['admin', 'nurse', 'doctor'] %}
+              {% elif o.status == '已驳回' %}{% set has_action = role in ['admin', 'doctor'] %}
+              {% endif %}
+              {% if not has_action %}
+              <span class="small muted">
+                {% if o.status == '待审核' %}等待药师审方
+                {% elif o.status == '待校对' %}等待护士校对
+                {% elif o.status == '待执行' %}等待护士执行
+                {% elif o.status == '已驳回' %}等待医生修改重提
+                {% elif o.status == '已完成' %}流程已完成
+                {% elif o.status == '已停止' %}医嘱已停止
+                {% endif %}
+              </span>
+              {% endif %}
+            </div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="empty">当前筛选条件下暂无医嘱</div>
+  {% endif %}
+</div>
+{% endblock %}

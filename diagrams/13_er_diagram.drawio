@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-23T11:32:35.000Z" agent="TraeDrawio" version="24.0.0" type="device">
+  <diagram id="page-1" name="概念E-R图">
+    <mxGraphModel dx="0" dy="0" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2840" pageHeight="1760" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr_title" value="医院病房管理系统 · 概念 E-R 图" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=24;fontColor=#173A5C;align=left;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="14" width="2740" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_sub" value="16 个核心实体｜16 个联系　·　实体框内列出主要属性（首项为标识属性），菱形内标注联系名称与基数；完整字段/外键/索引见数据库表结构图（图14–17）" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#475569;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="2740" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="dept" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;科室&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;dept_id · dept_name · dept_type&lt;br&gt;parent_id · status&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#B7791F;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="70" y="182" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="ward" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;病区&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;ward_id · dept_id · ward_name&lt;br&gt;floor_no · bed_total · status&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#B7791F;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="750" y="182" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="bed" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;床位&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;bed_id · room_id · bed_no&lt;br&gt;bed_type · status · current_admission_id&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#B7791F;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="182" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="staff" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;医护人员&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;staff_id · staff_no · name · role&lt;br&gt;dept_id · title · license_no&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#B7791F;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="2190" y="182" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="patient" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;患者&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;patient_id · medical_record_no&lt;br&gt;name · gender · id_no · phone&lt;br&gt;insurance_type · allergy_history&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#B7791F;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="70" y="602" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="admission" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;住院登记&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;admission_id · admission_no&lt;br&gt;patient_id · bed_id · staff_id&lt;br&gt;patient_status · admission_time · prepay_balance&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2E5E8C;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="750" y="602" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="order" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;医嘱&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;order_id · order_no · admission_id&lt;br&gt;order_type · order_category&lt;br&gt;doctor_id · status · start_time&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2E5E8C;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="602" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="order_item" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;医嘱明细&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;item_id · order_id · item_type&lt;br&gt;item_name · dose · frequency&lt;br&gt;quantity · unit_price · billing_flag&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2E5E8C;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="2190" y="602" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="assessment" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;护理评估&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;assessment_id · admission_id&lt;br&gt;assess_type · total_score · risk_level&lt;br&gt;measures · assessor_id · assess_time&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1032" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="vital" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;生命体征&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;vital_id · admission_id · record_time&lt;br&gt;temperature · pulse · respiration&lt;br&gt;bp · spo2 · pain_score · is_abnormal&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="750" y="1032" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="report" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;检查检验报告&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;report_id · admission_id · order_id&lt;br&gt;report_type · item_name · result_value&lt;br&gt;abnormal_flag · critical_flag · report_time&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E6F4F1;strokeColor=#1F7A6B;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="1032" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="exec" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;医嘱执行记录&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;exec_id · order_id · item_id&lt;br&gt;plan_time · exec_time · executor_id&lt;br&gt;checker_id · exec_status · billing_status&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2E5E8C;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="2190" y="1032" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="fee" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;费用/结算&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;settlement_id · admission_id&lt;br&gt;total_amount · insurance_paid&lt;br&gt;prepay_used · refund_amount · status&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#6B5BA7;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1452" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="discharge" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;出院记录&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;discharge_id · admission_id&lt;br&gt;discharge_time · diagnosis · outcome&lt;br&gt;discharge_medication · followup_plan&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#6B5BA7;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="750" y="1452" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="followup" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;随访记录&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;followup_id · discharge_id&lt;br&gt;plan_time · method · content&lt;br&gt;recovery_status · satisfaction · status&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F1ECFA;strokeColor=#6B5BA7;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="1452" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="critical" value="&lt;div style='font-size:15px;font-weight:700;color:#173A5C;margin-bottom:5px'&gt;危急值&lt;/div&gt;&lt;div style='font-size:10.8px;color:#334155;line-height:1.5'&gt;critical_id · report_id · item_name&lt;br&gt;result_value · found_time · receive_time&lt;br&gt;handle_time · feedback_time · status&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF2FB;strokeColor=#2E5E8C;strokeWidth=1.8;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=4;spacingBottom=4;" vertex="1" parent="1">
+          <mxGeometry x="2190" y="1452" width="340" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="r_dept_ward" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;下设&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="500" y="205" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_dept_ward_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="dept" target="r_dept_ward">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_dept_ward_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_dept_ward" target="ward">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ward_bed" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;配置&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="205" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ward_bed_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ward" target="r_ward_bed">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_ward_bed_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_ward_bed" target="bed">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_bed_adm" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;分配&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="415" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_bed_adm_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="bed" target="r_bed_adm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_bed_adm_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_bed_adm" target="admission">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pat_adm" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;办理&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="500" y="625" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pat_adm_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="patient" target="r_pat_adm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_pat_adm_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_pat_adm" target="admission">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_staff_adm" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;主管&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1670" y="445" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_staff_adm_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="staff" target="r_staff_adm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_staff_adm_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_staff_adm" target="admission">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_staff_order" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;开立&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="2000" y="425" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_staff_order_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="staff" target="r_staff_order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_staff_order_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_staff_order" target="order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_order" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;产生&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="625" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_order_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="admission" target="r_adm_order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_order_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_adm_order" target="order">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_order_item" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;包含&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1910" y="625" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_order_item_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="order" target="r_order_item">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_order_item_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_order_item" target="order_item">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_item_exec" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;执行&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="2280" y="840" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_item_exec_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="order_item" target="r_item_exec">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_item_exec_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_item_exec" target="exec">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_assess" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;评估&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="500" y="885" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_assess_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="admission" target="r_adm_assess">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_assess_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_adm_assess" target="assessment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_vital" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;记录&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="840" y="855" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_vital_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="admission" target="r_adm_vital">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_vital_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_adm_vital" target="vital">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_report" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;产生&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="855" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_report_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="admission" target="r_adm_report">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_report_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_adm_report" target="report">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_fee" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;结算&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="480" y="1235" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_fee_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="admission" target="r_adm_fee">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_fee_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_adm_fee" target="fee">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_discharge" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;形成&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : 0..1&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="1235" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_adm_discharge_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="admission" target="r_adm_discharge">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="760" />
+              <mxPoint x="1180" y="1240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r_adm_discharge_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_adm_discharge" target="discharge">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_discharge_followup" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;随访&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : N&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="1475" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_discharge_followup_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="discharge" target="r_discharge_followup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_discharge_followup_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_discharge_followup" target="followup">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_report_critical" value="&lt;b style='font-size:13.5px;color:#0F172A'&gt;触发&lt;/b&gt;&lt;br&gt;&lt;span style='font-size:10.8px;color:#475569'&gt;1 : 0..1&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#475569;strokeWidth=1.5;fontFamily=Microsoft YaHei;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="1900" y="1235" width="160" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="r_report_critical_a" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="report" target="r_report_critical">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r_report_critical_b" value="" style="edgeStyle=none;rounded=0;html=1;strokeColor=#64748B;strokeWidth=1.35;endArrow=none;endFill=0;fontFamily=Microsoft YaHei;fontSize=11;fontColor=#64748B;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="r_report_critical" target="critical">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="er_key_legend" value="&lt;b&gt;标识与属性说明：&lt;/b&gt;实体首项为标识属性（主键，如 patient_id、admission_id）；FK 字段（如 bed_id、order_id、report_id）表示实体间引用；完整字段类型、约束、索引见数据库表结构图。" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=11.2;fontColor=#475569;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="60" y="420" width="380" height="94" as="geometry" />
+        </mxCell>
+        <mxCell id="er_rel_legend" value="&lt;b&gt;主要业务约束：&lt;/b&gt;① 患者可多次住院，每次形成一条住院登记；② 一个床位同一时间仅对应一名在院患者（历史分配可多条）；③ 一条医嘱包含多条明细，每条明细可生成多条执行记录；④ 检查报告可触发 0 或 1 条危急值闭环记录；⑤ 出院记录形成后产生随访计划。" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=10.8;fontColor=#475569;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="2190" y="1190" width="520" height="110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

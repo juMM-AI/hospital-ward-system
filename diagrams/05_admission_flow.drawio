@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-23T11:10:59.000Z" agent="TraeDrawio" version="24.0.0" type="device">
+  <diagram id="page-1" name="入院办理流程">
+    <mxGraphModel dx="0" dy="0" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1092" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hdr_title" value="入院办理与入科接诊流程（泳道图）" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=24;fontColor=#173A5C;align=left;verticalAlign=middle;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="14" width="2300" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr_sub" value="覆盖门诊/急诊开具住院证、住院处身份医保核验、预交金与床位预分、病区接诊评估与首次医嘱下达" style="text;html=1;strokeColor=none;fillColor=none;fontFamily=Microsoft YaHei;fontSize=13;fontColor=#475569;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="2300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFCF8;strokeColor=#CBD5E1;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="50" y="104" width="460" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0_hd" value="患者 / 家属" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B85C1E;strokeColor=#B85C1E;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="50" y="104" width="460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="lane0_accent" value="" style="rounded=0;fillColor=#B85C1E;strokeColor=none;opacity=35;" vertex="1" parent="1">
+          <mxGeometry x="50" y="152" width="4" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFDF7;strokeColor=#CBD5E1;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="510" y="104" width="460" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1_hd" value="住院处 / 收费" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9A6400;strokeColor=#9A6400;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="510" y="104" width="460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="lane1_accent" value="" style="rounded=0;fillColor=#9A6400;strokeColor=none;opacity=35;" vertex="1" parent="1">
+          <mxGeometry x="510" y="152" width="4" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FBFFFC;strokeColor=#CBD5E1;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="970" y="104" width="460" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2_hd" value="病区护士" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#246B47;strokeColor=#246B47;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="970" y="104" width="460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="lane2_accent" value="" style="rounded=0;fillColor=#246B47;strokeColor=none;opacity=35;" vertex="1" parent="1">
+          <mxGeometry x="970" y="152" width="4" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FBFDFF;strokeColor=#CBD5E1;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="104" width="460" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3_hd" value="住院医生" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#245A8A;strokeColor=#245A8A;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="104" width="460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="lane3_accent" value="" style="rounded=0;fillColor=#245A8A;strokeColor=none;opacity=35;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="152" width="4" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4_bg" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFBFD;strokeColor=#CBD5E1;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="1890" y="104" width="460" height="838" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4_hd" value="系统 / 平台" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#475569;strokeColor=#475569;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=15.5;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1890" y="104" width="460" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="lane4_accent" value="" style="rounded=0;fillColor=#475569;strokeColor=none;opacity=35;" vertex="1" parent="1">
+          <mxGeometry x="1890" y="152" width="4" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="门诊/急诊就诊" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FDF0E4;strokeColor=#B85C1E;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="100" y="164" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="评估病情，开具住院证/住院申请" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E7F0FA;strokeColor=#245A8A;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="164" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="持住院证、身份证、医保卡到住院处" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FDF0E4;strokeColor=#B85C1E;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="100" y="276" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="核验身份、医保资格与住院信息" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#9A6400;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="560" y="388" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="系统校验：患者主索引、&lt;br&gt;过敏史、重复住院提醒" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#64748B;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1940" y="388" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="身份 / 医保&lt;br&gt;核验通过？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#B7791F;strokeWidth=1.8;fontFamily=Microsoft YaHei;fontSize=13.6;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=2;spacingRight=2;" vertex="1" parent="1">
+          <mxGeometry x="576" y="488" width="328" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="补充证件/材料，&lt;br&gt;办理医保备案" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FDF0E4;strokeColor=#B85C1E;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="100" y="500" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="建立住院登记、医保备案，&lt;br&gt;收/核预交金（危急重症可绿色通道）" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FFF4D6;strokeColor=#9A6400;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="560" y="612" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" value="生成住院号/病案号，冻结预分床位，&lt;br&gt;发送入院通知与准备床单元消息" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#64748B;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1940" y="612" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" value="入病区" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#FDF0E4;strokeColor=#B85C1E;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="100" y="724" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="接诊：核对身份、测量生命体征、&lt;br&gt;入院护理评估与风险筛查" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E3F2E8;strokeColor=#246B47;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="724" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" value="病区接诊：问病史/查体，&lt;br&gt;开首次医嘱与护理级别" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E7F0FA;strokeColor=#245A8A;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="724" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="p7" value="完成入院，进入住院诊疗周期" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;fillColor=#E4F3E8;strokeColor=#2F7D57;strokeWidth=1.8;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="105" y="839" width="350" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" value="正式分床，佩戴腕带，&lt;br&gt;风险标识与入院宣教" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#E3F2E8;strokeColor=#246B47;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14.2;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="836" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" value="确认床位占用，激活医嘱、&lt;br&gt;护理任务与计费" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EEF2F6;strokeColor=#64748B;strokeWidth=1.6;fontFamily=Microsoft YaHei;fontSize=14;fontColor=#0F172A;fontStyle=0;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=3;spacingBottom=3;" vertex="1" parent="1">
+          <mxGeometry x="1940" y="836" width="360" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="就诊" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="p1" target="d1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="交付住院证" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="d1" target="p2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1660" y="252" />
+              <mxPoint x="280" y="252" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="到住院处办理" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="p2" target="c3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="364" />
+              <mxPoint x="740" y="364" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="提交登记信息" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="c3" target="s3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="c3" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="校验结果" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="s3" target="c4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2120" y="476" />
+              <mxPoint x="930" y="476" />
+              <mxPoint x="930" y="532" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="否" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="c4" target="p4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="补全后重办" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="p4" target="c3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="36" y="532" />
+              <mxPoint x="36" y="420" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="是" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="c4" target="c5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="登记/预交金/医保备案" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="c5" target="s5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="患者入病区" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="c5" target="p6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="700" />
+              <mxPoint x="280" y="700" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="入院通知/床单元准备" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="s5" target="n6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2120" y="700" />
+              <mxPoint x="1200" y="700" />
+            </Array>
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="入科" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="p6" target="n6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="n6" target="d6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="n6" target="n7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="提交首次医嘱" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="d6" target="s7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2120" y="756" />
+            </Array>
+            <mxPoint x="8" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="推送护理任务/计费" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="s7" target="n7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" value="入院完成" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#334155;strokeWidth=1.7;endArrow=block;endFill=1;endSize=9;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Microsoft YaHei;fontSize=12.2;fontColor=#334155;labelBackgroundColor=#FFFFFF;jumpStyle=arc;jumpSize=6;" edge="1" parent="1" source="n7" target="p7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_note" value="&lt;b&gt;图例：&lt;/b&gt;圆角矩形＝活动/任务　·　菱形＝判断　·　文档/系统任务＝文书、单据或系统自动处理　·　绿色扁圆＝流程起止　·　实线箭头＝正常业务流　·　回退箭头＝未通过/补正后的重办路径。" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=11.5;fontColor=#475569;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="958" width="2300" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="footnote" value="&lt;b&gt;业务规则：&lt;/b&gt;① 入院登记必须核验患者身份与医保资格，系统按身份证/医保卡/手机号匹配患者主索引，防止重复住院；② 预交金不足时按医院政策执行“先诊疗后付费”或绿色通道，危急重症患者可先收治、后补办登记与预交金（24 小时内完成）；③ 预分床位由系统冻结，正式床位在病区接诊后确认，床位状态由“预留”转为“占用”；④ 入院护理评估须在患者入科 2 小时内完成，高风险（跌倒/压疮/VTE 等）自动触发护理计划、床旁标识与交接班重点；⑤ 首次医嘱须由有处方权的医生开立并电子签名，经护士校对后方可执行。" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#F8FAFC;strokeColor=#CBD5E1;strokeWidth=1;fontFamily=Microsoft YaHei;fontSize=11.5;fontColor=#475569;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=6;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="50" y="998" width="2300" height="76" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

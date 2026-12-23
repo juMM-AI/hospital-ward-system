@@ -1,0 +1,163 @@
+{% extends 'base.html' %}
+{% from '_macros.html' import badge %}
+{% block title %}危急值闭环{% endblock %}
+{% block heading %}危急值闭环管理{% endblock %}
+{% block subheading %}发现登记 → 电话+系统双通道通知 → 临床接收确认 → 医生处置反馈；全过程时间戳留痕{% endblock %}
+
+{% block content %}
+<div class="grid g-3" style="margin-bottom:18px">
+  <div class="stat red">
+    <div class="stat-label">待闭环危急值</div>
+    <div class="stat-value">{{ pending }}<small>条</small></div>
+    <div class="stat-foot">状态不为「已反馈」的危急值记录</div>
+  </div>
+  <div class="stat amber">
+    <div class="stat-label">当前待通知</div>
+    <div class="stat-value">{{ criticals|selectattr('status', 'equalto', '待通知')|list|length }}<small>条</small></div>
+    <div class="stat-foot">须立即电话通知病区并记录时间</div>
+  </div>
+  <div class="stat teal">
+    <div class="stat-label">已反馈闭环</div>
+    <div class="stat-value">{{ criticals|selectattr('status', 'equalto', '已反馈')|list|length }}<small>条</small></div>
+    <div class="stat-foot">处置意见与反馈时间已归档</div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="card-title">闭环流程</div>
+      <div class="card-sub">每个节点均记录操作人与时间；超时未反馈自动升级至科主任 / 医务科</div>
+    </div>
+  </div>
+  <div class="flow-strip">
+    <div class="flow-box"><b>① 发现与登记</b><span>医技/检验复核后登记危急值项目与结果</span></div>
+    <div class="flow-box"><b>② 双通道通知</b><span>电话通知病区 + 系统弹窗/消息，记录通知时间</span></div>
+    <div class="flow-box"><b>③ 临床接收确认</b><span>医生/护士确认接收并记录接收时间</span></div>
+    <div class="flow-box"><b>④ 处置与反馈</b><span>医生填写处置意见、时间，完成闭环归档</span></div>
+  </div>
+  <div class="hint">
+    <b>演示流程：</b>「李秀兰 · 血糖 28.6 mmol/L」当前为待通知 → 护士/质控/管理员点击「双通道通知」→ 医生/护士「接收确认」→ 医生填写处置并反馈。
+    「陈晓梅 · 血钾 6.2 mmol/L」已通知，可直接体验接收与医生处置闭环。
+  </div>
+</div>
+
+{% if role in ['admin', 'qa', 'nurse'] %}
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="card-title">登记危急值</div>
+      <div class="card-sub">危急值由检验/检查科室复核后登记，默认状态为「待通知」</div>
+    </div>
+  </div>
+  <form method="post" action="{{ url_for('critical_create') }}">
+    <div class="form-grid" style="grid-template-columns: 1.4fr 1fr 1fr .9fr;">
+      <div class="field mb-0">
+        <label>在院患者 *</label>
+        <select class="input" name="admission_id" required>
+          <option value="">请选择患者</option>
+          {% for a in active %}
+          <option value="{{ a.admission_id }}">{{ a.patient_name }} · {{ a.admission_no }} · {{ a.ward_name }} {{ a.room_no }}-{{ a.bed_no }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="field mb-0">
+        <label>危急值项目 *</label>
+        <input class="input" name="item_name" placeholder="如：血钾 / 血糖 / 血红蛋白" required>
+      </div>
+      <div class="field mb-0">
+        <label>危急结果 *</label>
+        <input class="input" name="result_value" placeholder="如：6.2 mmol/L" required>
+      </div>
+      <div class="field mb-0">
+        <label>报告来源</label>
+        <input class="input" name="reporter" value="检验科 LIS">
+      </div>
+    </div>
+    <div class="form-actions">
+      <button class="btn btn-danger" type="submit">登记危急值并启动通知</button>
+    </div>
+  </form>
+</div>
+{% endif %}
+
+<div class="card">
+  <div class="card-head">
+    <div>
+      <div class="card-title">危急值记录与处置</div>
+      <div class="card-sub">按发现时间倒序 · 表格中展示各时间戳与闭环状态</div>
+    </div>
+  </div>
+  {% if criticals %}
+  <div class="table-wrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>患者 / 住院号</th>
+          <th>危急值项目 / 结果</th>
+          <th>发现时间</th>
+          <th>通知时间</th>
+          <th>接收时间</th>
+          <th>处置 / 反馈</th>
+          <th>状态</th>
+          <th style="min-width:210px">闭环操作</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for c in criticals %}
+        <tr>
+          <td class="nowrap">
+            <span class="strong">{{ c.patient_name }}</span>
+            <span class="subline">{{ c.admission_no }} · {{ c.ward_name }} {{ c.room_no }}-{{ c.bed_no }}</span>
+          </td>
+          <td>
+            <span class="strong">{{ c.item_name }}</span>：<span class="badge danger">{{ c.result_value }}</span>
+            <span class="subline">来源：{{ c.reporter or '-' }}</span>
+          </td>
+          <td class="nowrap small">{{ c.found_time }}</td>
+          <td class="nowrap small">{{ c.notify_time or '—' }}</td>
+          <td class="nowrap small">{{ c.receive_time or '—' }}</td>
+          <td style="min-width:150px">
+            {% if c.handle_note %}{{ c.handle_note }}<span class="subline">{{ c.handle_time }}</span>{% else %}<span class="muted small">待医生处置</span>{% endif %}
+          </td>
+          <td>{{ badge(c.status) }}</td>
+          <td>
+            <div class="cell-actions">
+              {% if c.status == '待通知' and role in ['admin', 'qa', 'nurse'] %}
+              <form method="post" action="{{ url_for('critical_action') }}" class="inline-form">
+                <input type="hidden" name="critical_id" value="{{ c.critical_id }}">
+                <button class="btn btn-warn btn-sm" name="action" value="notify" type="submit">双通道通知</button>
+              </form>
+              {% elif c.status == '已通知' and role in ['admin', 'doctor', 'nurse'] %}
+              <form method="post" action="{{ url_for('critical_action') }}" class="inline-form">
+                <input type="hidden" name="critical_id" value="{{ c.critical_id }}">
+                <button class="btn btn-primary btn-sm" name="action" value="receive" type="submit">接收确认</button>
+              </form>
+              {% elif c.status == '已接收' and role in ['admin', 'doctor'] %}
+              <form method="post" action="{{ url_for('critical_action') }}" class="inline-form">
+                <input type="hidden" name="critical_id" value="{{ c.critical_id }}">
+                <input class="input-sm" name="handle_note" placeholder="处置意见" style="width:120px">
+                <button class="btn btn-teal btn-sm" name="action" value="handle" type="submit">处置并反馈</button>
+              </form>
+              {% elif c.status == '已反馈' %}
+              <span class="badge ok">闭环完成</span>
+              {% else %}
+              <span class="small muted">
+                {% if c.status == '待通知' %}等待有权限人员通知
+                {% elif c.status == '已通知' %}等待医生/护士接收
+                {% elif c.status == '已接收' %}等待医生处置反馈
+                {% endif %}
+              </span>
+              {% endif %}
+            </div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="empty">暂无危急值记录</div>
+  {% endif %}
+</div>
+{% endblock %}

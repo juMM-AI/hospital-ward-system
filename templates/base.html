@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}工作台{% endblock %} · 医院病房管理系统</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  {% block head %}{% endblock %}
+</head>
+<body>
+{% if current_user %}
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo-mark">+</div>
+      <div>
+        <div class="brand-title">病房管理系统</div>
+        <div class="brand-sub">WARDCARE · DEMO</div>
+      </div>
+    </div>
+    <nav class="nav">
+      {% for item in nav_items %}
+      <a class="nav-item {{ 'active' if request.endpoint == item.module else '' }}" href="{{ item.url }}">
+        <span class="nav-mark">{{ item.mark }}</span>
+        <span>{{ item.label }}</span>
+        {% if item.module == 'orders' and badges.orders %}
+        <em class="nav-badge">{{ badges.orders }}</em>
+        {% elif item.module == 'critical' and badges.critical %}
+        <em class="nav-badge">{{ badges.critical }}</em>
+        {% endif %}
+      </a>
+      {% endfor %}
+    </nav>
+    <div class="sidebar-foot">
+      <b>{{ current_user.display_name }}</b>
+      {{ current_user.role_label }} · {{ current_user.username }}
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1>{% block heading %}工作台{% endblock %}</h1>
+        <div class="sub">{% block subheading %}医院病房全流程管理演示{% endblock %}</div>
+      </div>
+      <div class="topbar-right">
+        <div class="top-date">{{ now_text }}<br>演示环境 · 数据实时生效</div>
+        <div class="user-chip">
+          <div class="avatar">{{ current_user.display_name[:1] }}</div>
+          <div>
+            <b>{{ current_user.display_name }}</b>
+            <span>{{ current_user.role_label }}</span>
+          </div>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="{{ url_for('logout') }}">退出</a>
+      </div>
+    </header>
+
+    <div class="content">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+        <div class="flash-wrap">
+          {% for category, message in messages %}
+          <div class="flash {{ category }}">{{ message }}</div>
+          {% endfor %}
+        </div>
+        {% endif %}
+      {% endwith %}
+      {% block content %}{% endblock %}
+    </div>
+  </main>
+</div>
+{% else %}
+{% block auth %}{% endblock %}
+{% endif %}
+{% block scripts %}{% endblock %}
+</body>
+</html>

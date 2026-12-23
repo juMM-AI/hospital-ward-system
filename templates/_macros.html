@@ -1,0 +1,7 @@
+{# 通用徽章：按状态文字自动映射颜色 #}
+{% macro badge(text) -%}
+{%- set ok = ['已完成', '已结算', '已反馈', '在院', '好转', '正常'] -%}
+{%- set warn = ['待审核', '待校对', '待执行', '待通知', '已通知', '已接收', '待随访', '待出院', '待清洁', '中风险', '预留', '待补登记'] -%}
+{%- set danger = ['已驳回', '已停止', '高风险', '极高风险', '停用', '维修', '欠费预警'] -%}
+<span class="badge {{ 'ok' if text in ok else 'warn' if text in warn else 'danger' if text in danger else 'info' }}">{{ text }}</span>
+{%- endmacro %}
